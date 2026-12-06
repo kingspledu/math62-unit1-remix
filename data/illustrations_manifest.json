@@ -1,0 +1,448 @@
+{
+  "generated": {
+    "ill_hero_01": {
+      "id": "ill_hero_01",
+      "sheet_id": "HERO_01",
+      "path": "../assets/illustrations/ill_hero_01.png",
+      "width": 1023,
+      "height": 758,
+      "ratio": 1.35,
+      "target_page": "PAGE_007",
+      "target_slot": "intro_hero_photo",
+      "target_problem": null
+    },
+    "ill_hero_02": {
+      "id": "ill_hero_02",
+      "sheet_id": "HERO_02",
+      "path": "../assets/illustrations/ill_hero_02.png",
+      "width": 1023,
+      "height": 758,
+      "ratio": 1.35,
+      "target_page": "PAGE_034",
+      "target_slot": "closing_pond_bg",
+      "target_problem": null
+    },
+    "ill_w01": {
+      "id": "ill_w01",
+      "sheet_id": "SH_2x3_01",
+      "path": "../assets/illustrations/ill_w01.png",
+      "width": 444,
+      "height": 242,
+      "ratio": 1.83,
+      "target_page": "PAGE_008",
+      "target_slot": "concept_1_1_photo",
+      "target_problem": null
+    },
+    "ill_w02": {
+      "id": "ill_w02",
+      "sheet_id": "SH_2x3_01",
+      "path": "../assets/illustrations/ill_w02.png",
+      "width": 445,
+      "height": 242,
+      "ratio": 1.84,
+      "target_page": "PAGE_019",
+      "target_slot": "concept_1_4_photo",
+      "target_problem": null
+    },
+    "ill_w03": {
+      "id": "ill_w03",
+      "sheet_id": "SH_2x3_01",
+      "path": "../assets/illustrations/ill_w03.png",
+      "width": 444,
+      "height": 245,
+      "ratio": 1.81,
+      "target_page": "PAGE_013",
+      "target_slot": null,
+      "target_problem": "019"
+    },
+    "ill_w04": {
+      "id": "ill_w04",
+      "sheet_id": "SH_2x3_01",
+      "path": "../assets/illustrations/ill_w04.png",
+      "width": 444,
+      "height": 244,
+      "ratio": 1.82,
+      "target_page": "PAGE_014",
+      "target_slot": null,
+      "target_problem": "026"
+    },
+    "ill_w05": {
+      "id": "ill_w05",
+      "sheet_id": "SH_2x3_01",
+      "path": "../assets/illustrations/ill_w05.png",
+      "width": 444,
+      "height": 240,
+      "ratio": 1.85,
+      "target_page": "PAGE_015",
+      "target_slot": null,
+      "target_problem": "031"
+    },
+    "ill_w06": {
+      "id": "ill_w06",
+      "sheet_id": "SH_2x3_01",
+      "path": "../assets/illustrations/ill_w06.png",
+      "width": 445,
+      "height": 239,
+      "ratio": 1.86,
+      "target_page": "PAGE_017",
+      "target_slot": null,
+      "target_problem": "046"
+    },
+    "ill_w07": {
+      "id": "ill_w07",
+      "sheet_id": "SH_2x3_02",
+      "path": "../assets/illustrations/ill_w07.png",
+      "width": 530,
+      "height": 240,
+      "ratio": 2.21,
+      "target_page": "PAGE_022",
+      "target_slot": null,
+      "target_problem": "064"
+    },
+    "ill_w08": {
+      "id": "ill_w08",
+      "sheet_id": "SH_2x3_02",
+      "path": "../assets/illustrations/ill_w08.png",
+      "width": 519,
+      "height": 241,
+      "ratio": 2.15,
+      "target_page": "PAGE_025",
+      "target_slot": null,
+      "target_problem": "079"
+    },
+    "ill_w09": {
+      "id": "ill_w09",
+      "sheet_id": "SH_2x3_02",
+      "path": "../assets/illustrations/ill_w09.png",
+      "width": 530,
+      "height": 242,
+      "ratio": 2.19,
+      "target_page": "PAGE_028",
+      "target_slot": null,
+      "target_problem": "095"
+    },
+    "ill_w10": {
+      "id": "ill_w10",
+      "sheet_id": "SH_2x3_02",
+      "path": "../assets/illustrations/ill_w10.png",
+      "width": 519,
+      "height": 241,
+      "ratio": 2.15,
+      "target_page": "PAGE_029",
+      "target_slot": null,
+      "target_problem": "101"
+    },
+    "ill_w11": {
+      "id": "ill_w11",
+      "sheet_id": "SH_2x3_02",
+      "path": "../assets/illustrations/ill_w11.png",
+      "width": 530,
+      "height": 240,
+      "ratio": 2.21,
+      "target_page": "PAGE_031",
+      "target_slot": null,
+      "target_problem": "108"
+    },
+    "ill_w12": {
+      "id": "ill_w12",
+      "sheet_id": "SH_2x3_02",
+      "path": "../assets/illustrations/ill_w12.png",
+      "width": 519,
+      "height": 240,
+      "ratio": 2.16,
+      "target_page": "PAGE_031",
+      "target_slot": null,
+      "target_problem": "110"
+    },
+    "ill_w13": {
+      "id": "ill_w13",
+      "sheet_id": "SH_2x3_03",
+      "path": "../assets/illustrations/ill_w13.png",
+      "width": 546,
+      "height": 241,
+      "ratio": 2.27,
+      "target_page": "PAGE_033",
+      "target_slot": null,
+      "target_problem": "116"
+    },
+    "ill_w14": {
+      "id": "ill_w14",
+      "sheet_id": "SH_2x3_03",
+      "path": "../assets/illustrations/ill_w14.png",
+      "width": 546,
+      "height": 242,
+      "ratio": 2.26,
+      "target_page": "PAGE_033",
+      "target_slot": null,
+      "target_problem": "117"
+    },
+    "ill_w15": {
+      "id": "ill_w15",
+      "sheet_id": "SH_2x3_03",
+      "path": "../assets/illustrations/ill_w15.png",
+      "width": 546,
+      "height": 244,
+      "ratio": 2.24,
+      "target_page": "PAGE_017",
+      "target_slot": null,
+      "target_problem": "042"
+    },
+    "ill_w16": {
+      "id": "ill_w16",
+      "sheet_id": "SH_2x3_03",
+      "path": "../assets/illustrations/ill_w16.png",
+      "width": 547,
+      "height": 246,
+      "ratio": 2.22,
+      "target_page": "PAGE_025",
+      "target_slot": null,
+      "target_problem": "081"
+    },
+    "ill_w17": {
+      "id": "ill_w17",
+      "sheet_id": "SH_2x3_03",
+      "path": "../assets/illustrations/ill_w17.png",
+      "width": 546,
+      "height": 241,
+      "ratio": 2.27,
+      "target_page": "PAGE_030",
+      "target_slot": null,
+      "target_problem": "105"
+    },
+    "ill_w18": {
+      "id": "ill_w18",
+      "sheet_id": "SH_2x3_03",
+      "path": "../assets/illustrations/ill_w18.png",
+      "width": 546,
+      "height": 241,
+      "ratio": 2.27,
+      "target_page": "PAGE_032",
+      "target_slot": null,
+      "target_problem": "113"
+    }
+  },
+  "by_page": {
+    "intro_hero_photo": {
+      "id": "ill_hero_01",
+      "sheet_id": "HERO_01",
+      "path": "../assets/illustrations/ill_hero_01.png",
+      "width": 1023,
+      "height": 758,
+      "ratio": 1.35,
+      "target_page": "PAGE_007",
+      "target_slot": "intro_hero_photo",
+      "target_problem": null
+    },
+    "closing_pond_bg": {
+      "id": "ill_hero_02",
+      "sheet_id": "HERO_02",
+      "path": "../assets/illustrations/ill_hero_02.png",
+      "width": 1023,
+      "height": 758,
+      "ratio": 1.35,
+      "target_page": "PAGE_034",
+      "target_slot": "closing_pond_bg",
+      "target_problem": null
+    },
+    "concept_1_1_photo": {
+      "id": "ill_w01",
+      "sheet_id": "SH_2x3_01",
+      "path": "../assets/illustrations/ill_w01.png",
+      "width": 444,
+      "height": 242,
+      "ratio": 1.83,
+      "target_page": "PAGE_008",
+      "target_slot": "concept_1_1_photo",
+      "target_problem": null
+    },
+    "concept_1_4_photo": {
+      "id": "ill_w02",
+      "sheet_id": "SH_2x3_01",
+      "path": "../assets/illustrations/ill_w02.png",
+      "width": 445,
+      "height": 242,
+      "ratio": 1.84,
+      "target_page": "PAGE_019",
+      "target_slot": "concept_1_4_photo",
+      "target_problem": null
+    }
+  },
+  "by_problem": {
+    "019": {
+      "id": "ill_w03",
+      "sheet_id": "SH_2x3_01",
+      "path": "../assets/illustrations/ill_w03.png",
+      "width": 444,
+      "height": 245,
+      "ratio": 1.81,
+      "target_page": "PAGE_013",
+      "target_slot": null,
+      "target_problem": "019"
+    },
+    "026": {
+      "id": "ill_w04",
+      "sheet_id": "SH_2x3_01",
+      "path": "../assets/illustrations/ill_w04.png",
+      "width": 444,
+      "height": 244,
+      "ratio": 1.82,
+      "target_page": "PAGE_014",
+      "target_slot": null,
+      "target_problem": "026"
+    },
+    "031": {
+      "id": "ill_w05",
+      "sheet_id": "SH_2x3_01",
+      "path": "../assets/illustrations/ill_w05.png",
+      "width": 444,
+      "height": 240,
+      "ratio": 1.85,
+      "target_page": "PAGE_015",
+      "target_slot": null,
+      "target_problem": "031"
+    },
+    "046": {
+      "id": "ill_w06",
+      "sheet_id": "SH_2x3_01",
+      "path": "../assets/illustrations/ill_w06.png",
+      "width": 445,
+      "height": 239,
+      "ratio": 1.86,
+      "target_page": "PAGE_017",
+      "target_slot": null,
+      "target_problem": "046"
+    },
+    "064": {
+      "id": "ill_w07",
+      "sheet_id": "SH_2x3_02",
+      "path": "../assets/illustrations/ill_w07.png",
+      "width": 530,
+      "height": 240,
+      "ratio": 2.21,
+      "target_page": "PAGE_022",
+      "target_slot": null,
+      "target_problem": "064"
+    },
+    "079": {
+      "id": "ill_w08",
+      "sheet_id": "SH_2x3_02",
+      "path": "../assets/illustrations/ill_w08.png",
+      "width": 519,
+      "height": 241,
+      "ratio": 2.15,
+      "target_page": "PAGE_025",
+      "target_slot": null,
+      "target_problem": "079"
+    },
+    "095": {
+      "id": "ill_w09",
+      "sheet_id": "SH_2x3_02",
+      "path": "../assets/illustrations/ill_w09.png",
+      "width": 530,
+      "height": 242,
+      "ratio": 2.19,
+      "target_page": "PAGE_028",
+      "target_slot": null,
+      "target_problem": "095"
+    },
+    "101": {
+      "id": "ill_w10",
+      "sheet_id": "SH_2x3_02",
+      "path": "../assets/illustrations/ill_w10.png",
+      "width": 519,
+      "height": 241,
+      "ratio": 2.15,
+      "target_page": "PAGE_029",
+      "target_slot": null,
+      "target_problem": "101"
+    },
+    "108": {
+      "id": "ill_w11",
+      "sheet_id": "SH_2x3_02",
+      "path": "../assets/illustrations/ill_w11.png",
+      "width": 530,
+      "height": 240,
+      "ratio": 2.21,
+      "target_page": "PAGE_031",
+      "target_slot": null,
+      "target_problem": "108"
+    },
+    "110": {
+      "id": "ill_w12",
+      "sheet_id": "SH_2x3_02",
+      "path": "../assets/illustrations/ill_w12.png",
+      "width": 519,
+      "height": 240,
+      "ratio": 2.16,
+      "target_page": "PAGE_031",
+      "target_slot": null,
+      "target_problem": "110"
+    },
+    "116": {
+      "id": "ill_w13",
+      "sheet_id": "SH_2x3_03",
+      "path": "../assets/illustrations/ill_w13.png",
+      "width": 546,
+      "height": 241,
+      "ratio": 2.27,
+      "target_page": "PAGE_033",
+      "target_slot": null,
+      "target_problem": "116"
+    },
+    "117": {
+      "id": "ill_w14",
+      "sheet_id": "SH_2x3_03",
+      "path": "../assets/illustrations/ill_w14.png",
+      "width": 546,
+      "height": 242,
+      "ratio": 2.26,
+      "target_page": "PAGE_033",
+      "target_slot": null,
+      "target_problem": "117"
+    },
+    "042": {
+      "id": "ill_w15",
+      "sheet_id": "SH_2x3_03",
+      "path": "../assets/illustrations/ill_w15.png",
+      "width": 546,
+      "height": 244,
+      "ratio": 2.24,
+      "target_page": "PAGE_017",
+      "target_slot": null,
+      "target_problem": "042"
+    },
+    "081": {
+      "id": "ill_w16",
+      "sheet_id": "SH_2x3_03",
+      "path": "../assets/illustrations/ill_w16.png",
+      "width": 547,
+      "height": 246,
+      "ratio": 2.22,
+      "target_page": "PAGE_025",
+      "target_slot": null,
+      "target_problem": "081"
+    },
+    "105": {
+      "id": "ill_w17",
+      "sheet_id": "SH_2x3_03",
+      "path": "../assets/illustrations/ill_w17.png",
+      "width": 546,
+      "height": 241,
+      "ratio": 2.27,
+      "target_page": "PAGE_030",
+      "target_slot": null,
+      "target_problem": "105"
+    },
+    "113": {
+      "id": "ill_w18",
+      "sheet_id": "SH_2x3_03",
+      "path": "../assets/illustrations/ill_w18.png",
+      "width": 546,
+      "height": 241,
+      "ratio": 2.27,
+      "target_page": "PAGE_032",
+      "target_slot": null,
+      "target_problem": "113"
+    }
+  }
+}

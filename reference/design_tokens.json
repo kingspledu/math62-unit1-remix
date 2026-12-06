@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_MATH_ELEM_6_2",
+  "book_title": "초등수학 6-2",
+  "page": {
+    "format": "A4",
+    "width_mm": 210,
+    "height_mm": 297,
+    "width_pt": 595,
+    "height_pt": 842,
+    "scan_dpi": 300,
+    "px_width": 2478,
+    "px_height": 3504
+  },
+  "spacing": {
+    "margin_top_mm": 14,
+    "margin_bottom_mm": 16,
+    "margin_inner_mm": 18,
+    "margin_outer_mm": 14,
+    "column_gutter_mm": 8,
+    "section_gap_mm": 6,
+    "problem_gap_mm": 12,
+    "box_padding_mm": 4
+  },
+  "radii": {
+    "concept_box_mm": 4,
+    "type_header_pill_mm": 3,
+    "badge_pill_mm": 2,
+    "study_plan_card_mm": 3.5,
+    "answer_box_mm": 1.5
+  },
+  "borders": {
+    "divider_vertical": "0.35mm solid #C7CBD1",
+    "concept_box": "0.45mm solid #B5957D",
+    "type_box": "0.4mm solid #9CC684",
+    "focus_box": "0.45mm solid #E58C94",
+    "rule_box": "0.35mm solid #8E8E8E",
+    "narrative_line": "0.25mm solid #BFC4CC"
+  },
+  "stage_themes": {
+    "FRONT": { "primary": "#5CC09E", "secondary": "#2E4A5B", "surface": "#EBF7F2" },
+    "INTRO": { "primary": "#7C8EC4", "secondary": "#4D5F96", "surface": "#EEF1F9" },
+    "A": { "primary": "#8C5A3C", "secondary": "#E5A93C", "surface": "#FBF6EE", "accent": "#B74B6E" },
+    "B": { "primary": "#6BB045", "secondary": "#3D7A32", "surface": "#F3F8EE", "accent": "#D45873" },
+    "B_FOCUS": { "primary": "#DF6B77", "secondary": "#B94857", "surface": "#FDF2F3", "accent": "#E88B4D" },
+    "C": { "primary": "#4A6FA5", "secondary": "#2E4E7E", "surface": "#EFF4FA", "accent": "#7C5899" }
+  }
+}

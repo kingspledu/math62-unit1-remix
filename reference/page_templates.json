@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0.0",
+  "templates": [
+    {
+      "page_type": "front_cover_intro",
+      "layout_id": "LAYOUT_FRONT_INTRO",
+      "stage": "FRONT",
+      "sample_page_id": "PAGE_001",
+      "pages": [
+        "PAGE_001"
+      ],
+      "typical_components": [
+        "book_title",
+        "editorial_copy"
+      ],
+      "avg_blocks": 3.0,
+      "avg_problems": 0.0
+    },
+    {
+      "page_type": "book_features",
+      "layout_id": "LAYOUT_BOOK_FEATURES_AB",
+      "stage": "FRONT",
+      "sample_page_id": "PAGE_002",
+      "pages": [
+        "PAGE_002",
+        "PAGE_003"
+      ],
+      "typical_components": [
+        "book_title",
+        "editorial_copy",
+        "feature_card"
+      ],
+      "avg_blocks": 6.0,
+      "avg_problems": 0.0
+    },
+    {
+      "page_type": "study_guide",
+      "layout_id": "LAYOUT_STUDY_GUIDE",
+      "stage": "FRONT",
+      "sample_page_id": "PAGE_004",
+      "pages": [
+        "PAGE_004",
+        "PAGE_005"
+      ],
+      "typical_components": [
+        "book_title",
+        "illustration_caption",
+        "study_tip"
+      ],
+      "avg_blocks": 6.5,
+      "avg_problems": 0.0
+    },
+    {
+      "page_type": "table_of_contents",
+      "layout_id": "LAYOUT_TOC",
+      "stage": "FRONT",
+      "sample_page_id": "PAGE_006",
+      "pages": [
+        "PAGE_006"
+      ],
+      "typical_components": [
+        "book_title",
+        "toc_list"
+      ],
+      "avg_blocks": 2.0,
+      "avg_problems": 0.0
+    },
+    {
+      "page_type": "unit_intro",
+      "layout_id": "LAYOUT_UNIT_INTRO",
+      "stage": "INTRO",
+      "sample_page_id": "PAGE_007",
+      "pages": [
+        "PAGE_007"
+      ],
+      "typical_components": [
+        "study_plan_table",
+        "unit_header"
+      ],
+      "avg_blocks": 4.0,
+      "avg_problems": 0.0
+    },
+    {
+      "page_type": "stage_a_concept",
+      "layout_id": "LAYOUT_STAGE_A_SPLIT",
+      "stage": "A",
+      "sample_page_id": "PAGE_008",
+      "pages": [
+        "PAGE_008",
+        "PAGE_009",
+        "PAGE_010",
+        "PAGE_019",
+        "PAGE_020"
+      ],
+      "typical_components": [
+        "answer_ref",
+        "concept_box",
+        "concept_example",
+        "concept_header",
+        "concept_note",
+        "page_number",
+        "problem_item",
+        "running_header",
+        "stage_badge"
+      ],
+      "avg_blocks": 10.8,
+      "avg_problems": 2.0
+    },
+    {
+      "page_type": "stage_b_type",
+      "layout_id": "LAYOUT_STAGE_B_TWO_COL",
+      "stage": "B",
+      "sample_page_id": "PAGE_011",
+      "pages": [
+        "PAGE_011",
+        "PAGE_012",
+        "PAGE_013",
+        "PAGE_014",
+        "PAGE_015",
+        "PAGE_016",
+        "PAGE_017",
+        "PAGE_018",
+        "PAGE_021",
+        "PAGE_022",
+        "PAGE_023",
+        "PAGE_024",
+        "PAGE_025",
+        "PAGE_026",
+        "PAGE_028"
+      ],
+      "typical_components": [
+        "answer_ref",
+        "page_number",
+        "problem_item",
+        "running_header",
+        "stage_badge",
+        "type_header_box"
+      ],
+      "avg_blocks": 10.0,
+      "avg_problems": 5.6
+    },
+    {
+      "page_type": "stage_b_focus",
+      "layout_id": "LAYOUT_STAGE_B_2COL",
+      "stage": "B",
+      "sample_page_id": "PAGE_027",
+      "pages": [
+        "PAGE_027",
+        "PAGE_029"
+      ],
+      "typical_components": [
+        "answer_ref",
+        "focus_strategy_box",
+        "page_number",
+        "problem_item",
+        "problem_narrative_steps",
+        "running_header"
+      ],
+      "avg_blocks": 9.0,
+      "avg_problems": 4.0
+    },
+    {
+      "page_type": "stage_c_challenge",
+      "layout_id": "LAYOUT_STAGE_C_2COL",
+      "stage": "C",
+      "sample_page_id": "PAGE_030",
+      "pages": [
+        "PAGE_030",
+        "PAGE_031",
+        "PAGE_032",
+        "PAGE_033"
+      ],
+      "typical_components": [
+        "page_number",
+        "problem_item",
+        "stage_badge"
+      ],
+      "avg_blocks": 6.5,
+      "avg_problems": 4.0
+    },
+    {
+      "page_type": "unit_closing",
+      "layout_id": "LAYOUT_UNIT_CLOSING_PLAYGROUND",
+      "stage": "CLOSING",
+      "sample_page_id": "PAGE_034",
+      "pages": [
+        "PAGE_034"
+      ],
+      "typical_components": [
+        "answer_ref",
+        "illustration_caption",
+        "page_number",
+        "problem_item",
+        "stage_badge"
+      ],
+      "avg_blocks": 5.0,
+      "avg_problems": 1.0
+    }
+  ]
+}

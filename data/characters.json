@@ -1,0 +1,27 @@
+{
+  "style": "Photorealistic 35mm Kodak Portra 400 film photography, bright clean natural daylight, crisp focus, warm Korean educational editorial photography, authentic contemporary South Korean elementary school and everyday home settings",
+  "common_anchor": "Bright clean contemporary South Korean everyday and school environment, soft natural daylight, warm authentic colors, realistic textures, photorealistic 35mm Kodak film photography, consistent Korean 6th-grade student faces and clothing",
+  "negative_rules": "STRICTLY NO text, NO letters, NO numbers, NO Korean Hangul, NO English words, NO math symbols, NO labels, NO captions, NO speech bubbles, NO watermarks anywhere.",
+  "heightsCm": {
+    "minsu": 152,
+    "jiyoon": 149
+  },
+  "characters": [
+    {
+      "id": "minsu",
+      "name": "민수 (지호)",
+      "role": "초등 6학년 남학생 주인공",
+      "heightCm": 152,
+      "sheet_id": "char_minsu",
+      "prompt": "12-year-old Korean boy (152cm tall), neat short black hair, bright friendly eyes, wearing a clean navy blue cotton crewneck sweatshirt over a white collared shirt, khaki chino pants, white sneakers"
+    },
+    {
+      "id": "jiyoon",
+      "name": "지윤 (수아)",
+      "role": "초등 6학년 여학생 주인공",
+      "heightCm": 149,
+      "sheet_id": "char_jiyoon",
+      "prompt": "12-year-old Korean girl (149cm tall), shoulder-length dark brown hair tied in a neat low ponytail, bright cheerful expression, wearing a soft cream knit cardigan over a light sky-blue shirt, navy pleated skirt, white socks and light gray sneakers"
+    }
+  ]
+}

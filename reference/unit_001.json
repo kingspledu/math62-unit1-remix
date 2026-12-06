@@ -1,0 +1,1450 @@
+{
+  "unit_id": "UNIT_001",
+  "unit_title": "1. 분수의 나눗셈",
+  "page_range": {
+    "start": 7,
+    "end": 34,
+    "count": 28
+  },
+  "standard_study_days": 8,
+  "concepts": [
+    {
+      "page_id": "PAGE_008",
+      "text": "1-1 분모가 같은 (분수)÷(분수) | 유형 001, 002, 004, 005"
+    },
+    {
+      "page_id": "PAGE_009",
+      "text": "1-2 분모가 다른 (분수)÷(분수) [유형 003~006, 010, 011]"
+    },
+    {
+      "page_id": "PAGE_010",
+      "text": "1-3 (자연수)÷(분수) [유형 007~011, 019]"
+    },
+    {
+      "page_id": "PAGE_019",
+      "text": "1-4 (분수)÷(분수)를 분수의 곱셈으로 나타내기 | 유형 012~014, 020, 022~024"
+    },
+    {
+      "page_id": "PAGE_020",
+      "text": "1-5 대분수의 나눗셈 | 유형 015~024"
+    }
+  ],
+  "types_count": 24,
+  "types": [
+    {
+      "page_id": "PAGE_011",
+      "component_type": "type_header_box",
+      "text": "유형 001 분모가 같은 (분수)÷(분수) ; 분자끼리 나누어떨어지는 경우 [008쪽 1-1]\n• 분모가 같은 분수의 나눗셈\n→ 분자끼리 나누기\n→ 나누어떨어지면 몫은 자연수\n예 $\\frac{15}{16} \\div "
+    },
+    {
+      "page_id": "PAGE_011",
+      "component_type": "type_header_box",
+      "text": "유형 002 분모가 같은 (분수)÷(분수) ; 분자끼리 나누어떨어지지 않는 경우 [008쪽 1-1]\n• 분모가 같은 분수의 나눗셈\n→ 분자끼리 나누기\n→ 나누어떨어지지 않으면 몫은 분수\n예 $\\frac{8}{11} "
+    },
+    {
+      "page_id": "PAGE_012",
+      "component_type": "type_header_box",
+      "text": "유형 003 분모가 다른 (분수)÷(분수) [009쪽 1-2]\n• 분모가 다른 분수의 나눗셈\n→ 통분한 다음 분자끼리 나누기\n예 $\\frac{3}{5} \\div \\frac{3}{10} = \\frac{6}{10} \\d"
+    },
+    {
+      "page_id": "PAGE_013",
+      "component_type": "type_header_box",
+      "text": "유형 004 (분수)÷(분수)의 활용 [문해력] [008쪽 1-1, 009쪽 1-2]\n예 콩 $\\frac{16}{17}\\text{ kg}$을 한 봉지에 $\\frac{2}{17}\\text{ kg}$씩 나누어 담으면 몇"
+    },
+    {
+      "page_id": "PAGE_014",
+      "component_type": "type_header_box",
+      "text": "유형 005 최소(최대)의 활용 [008쪽 1-1, 009쪽 1-2]\n• 자루에 밀가루가 $\\frac{5}{6}\\text{ kg}$ 들어 있습니다. 이 밀가루를 $\\frac{3}{20}\\text{ kg}$씩 담을 수"
+    },
+    {
+      "page_id": "PAGE_015",
+      "component_type": "type_header_box",
+      "text": "유형 006 (분수)÷(분수)의 활용 ; 시간, 거리 [009쪽 1-2]\n• 같은 빠르기로 $\\blacksquare\\text{ km}$를 이동하는 데 $\\blacktriangle$시간이 걸릴 때\n→ ① ($1$시간 "
+    },
+    {
+      "page_id": "PAGE_015",
+      "component_type": "type_header_box",
+      "text": "유형 007 (자연수)÷(단위분수) [010쪽 1-3]\n• $\\text{㉠} \\div \\frac{1}{\\blacksquare} \\rightarrow \\text{㉠} \\times \\blacksquare$\n예 $4 \\d"
+    },
+    {
+      "page_id": "PAGE_016",
+      "component_type": "type_header_box",
+      "text": "유형 008 (자연수)÷(분수) [010쪽 1-3]\n• $\\text{㉠} \\div \\frac{\\blacktriangle}{\\blacksquare} \\rightarrow (\\text{㉠} \\div \\blacktrian"
+    },
+    {
+      "page_id": "PAGE_017",
+      "component_type": "type_header_box",
+      "text": "유형 009 (자연수)÷(분수)의 활용 [문해력] [010쪽 1-3]\n예 리본 $\\frac{2}{5}\\text{ m}$로 꽃 모양을 한 개 만들 수 있습니다. 리본 $6\\text{ m}$로는 똑같은 꽃 모양을 몇 개"
+    },
+    {
+      "page_id": "PAGE_018",
+      "component_type": "type_header_box",
+      "text": "유형 010 □ 안에 들어갈 수 있는 수 구하기 | 009쪽 1-2, 010쪽 1-3\n• $6 \\div \\frac{2}{\\square} > 9$에서 $\\square$ 안에 들어갈 수 있는 가장 작은 자연수 구하기\n$"
+    },
+    {
+      "page_id": "PAGE_018",
+      "component_type": "focus_strategy_box",
+      "text": "집중 공략\n유형 011 곱셈식에서 모르는 수 구하기 | 009쪽 1-2, 010쪽 1-3\n• $\\square$ 안에 알맞은 수 구하기\n$\\square \\times \\frac{2}{9} = \\frac{5}{6}$\n공략"
+    },
+    {
+      "page_id": "PAGE_021",
+      "component_type": "type_header_box",
+      "text": "유형 012 (분수)÷(분수)를 분수의 곱셈으로 나타내기 | 019쪽 1-4\n• $\\frac{\\text{ㄱ}}{\\blacksquare} \\div \\frac{\\text{ㄴ}}{\\blacktriangle} \\righta"
+    },
+    {
+      "page_id": "PAGE_021",
+      "component_type": "type_header_box",
+      "text": "유형 013 (분수)÷(분수)를 분수의 곱셈으로 나타내어 계산하기 | 019쪽 1-4\n• 분모가 다른 (분수)÷(분수)\n$\\rightarrow$ 나눗셈을 곱셈으로 바꾸고 나누는 분수의 분모와 분자를 바꾸어 계산\n예 "
+    },
+    {
+      "page_id": "PAGE_022",
+      "component_type": "type_header_box",
+      "text": "문해력\n유형 014 (분수)÷(분수)의 활용 ; 분수의 곱셈으로 나타내어 계산 | 019쪽 1-4\n예 식용유 $\\frac{3}{5}\\text{ L}$를 컵 한 개에 $\\frac{3}{10}\\text{ L}$씩 나누어"
+    },
+    {
+      "page_id": "PAGE_023",
+      "component_type": "type_header_box",
+      "text": "유형 015 대분수의 나눗셈 ; (자연수)÷(대분수) | 020쪽 1-5\n• $4 \\div 2\\frac{2}{3}$의 계산\n방법 ① $4 \\div 2\\frac{2}{3} = 4 \\div \\frac{8}{3} = \\f"
+    },
+    {
+      "page_id": "PAGE_024",
+      "component_type": "type_header_box",
+      "text": "유형 016 대분수의 나눗셈 ; (대분수)÷(진분수) | 020쪽 1-5\n• $1\\frac{1}{2} \\div \\frac{2}{3}$의 계산\n방법 ① $1\\frac{1}{2} \\div \\frac{2}{3} = \\fr"
+    },
+    {
+      "page_id": "PAGE_024",
+      "component_type": "type_header_box",
+      "text": "유형 017 대분수의 나눗셈 ; (대분수)÷(대분수) | 020쪽 1-5\n• $4\\frac{2}{3} \\div 1\\frac{7}{9}$의 계산\n방법 ① $4\\frac{2}{3} \\div 1\\frac{7}{9} = \\"
+    },
+    {
+      "page_id": "PAGE_025",
+      "component_type": "type_header_box",
+      "text": "문해력\n유형 018 대분수의 나눗셈의 활용 | 020쪽 1-5\n예 호떡 한 개를 만드는 데 설탕이 $\\frac{8}{9}\\text{ g}$ 필요합니다. 설탕 $5\\frac{1}{3}\\text{ g}$으로 만들 수 있"
+    },
+    {
+      "page_id": "PAGE_026",
+      "component_type": "type_header_box",
+      "text": "유형 019 도형의 변의 길이 구하기 | 010쪽 1-3, 020쪽 1-5\n• 직사각형의 넓이가 다음과 같을 때 $\\square$ 안에 알맞은 수 구하기\n[그림: 넓이 $1\\frac{13}{50}\\text{ m}^2"
+    },
+    {
+      "page_id": "PAGE_027",
+      "component_type": "focus_strategy_box",
+      "text": "집중 공략\n유형 020 약속에 따라 식을 세워 계산하기 (019쪽 1-4, 020쪽 1-5)\n• 기호 ▣에 대하여 ㉮▣㉯를 다음과 같이 약속할 때 $\\frac{8}{9} \\text{▣} \\frac{3}{13}$의 값"
+    },
+    {
+      "page_id": "PAGE_028",
+      "component_type": "type_header_box",
+      "text": "유형 021 처음 공을 떨어뜨린 높이 구하기 (020쪽 1-5)\n• 바닥에 닿으면 떨어뜨린 높이의 $\\frac{3}{8}$만큼 수직으로 튀어 오르는 공이 있습니다. 이 공이 첫 번째로 튀어 오른 높이가 $2\\frac"
+    },
+    {
+      "page_id": "PAGE_028",
+      "component_type": "type_header_box",
+      "text": "유형 022 도형 전체의 넓이 구하기 (019쪽 1-4, 020쪽 1-5)\n• 오른쪽 정사각형에서 색칠한 부분의 넓이가 $1\\frac{1}{24}\\text{ m}^2$일 때 정사각형 전체의 넓이 구하기\n→ 색칠한 부"
+    },
+    {
+      "page_id": "PAGE_029",
+      "component_type": "focus_strategy_box",
+      "text": "집중 공략\n유형 023 수 카드로 나눗셈 만들기 (019쪽 1-4, 020쪽 1-5)\n• 수 카드 [3], [5], [8] 중 2장을 골라 $\\square$ 안에 한 번씩만 써넣어 진분수의 나눗셈을 만들었습니다. 나"
+    },
+    {
+      "page_id": "PAGE_029",
+      "component_type": "focus_strategy_box",
+      "text": "집중 공략\n유형 024 바르게 계산한 값 구하기 (019쪽 1-4, 020쪽 1-5)\n• 어떤 수를 $1\\frac{1}{2}$로 나누어야 할 것을 잘못하여 곱했더니 $5\\frac{8}{11}$이 되었을 때 바르게 계"
+    }
+  ],
+  "problems_count": 119,
+  "problems": [
+    {
+      "page_id": "PAGE_008",
+      "page_number": 8,
+      "stage": "A",
+      "block_id": "BLOCK_011",
+      "problem_number": "001",
+      "difficulty": "A",
+      "badges": [],
+      "original_text": "001 계산해 보시오.\n(1) $\\frac{2}{3} \\div \\frac{1}{3}$\n(2) $\\frac{4}{5} \\div \\frac{1}{5}$\n(3) $\\frac{8}{9} \\div \\frac{2}{9}$\n(4) $\\frac{9}{10} \\div \\frac{3}{10}$\n(5) $\\frac{10}{13} \\div \\frac{2}{13}$\n(6) $\\frac{16}{17} \\div \\frac{4}{17}$\n(7) $\\frac{15}{19} \\div \\frac{5}{19}$\n(8) $\\frac{20}{21} \\div \\frac{10}{21}$"
+    },
+    {
+      "page_id": "PAGE_008",
+      "page_number": 8,
+      "stage": "A",
+      "block_id": "BLOCK_012",
+      "problem_number": "002",
+      "difficulty": "A",
+      "badges": [],
+      "original_text": "002 계산해 보시오.\n(1) $\\frac{2}{5} \\div \\frac{3}{5}$\n(2) $\\frac{5}{8} \\div \\frac{3}{8}$\n(3) $\\frac{9}{11} \\div \\frac{4}{11}$\n(4) $\\frac{5}{13} \\div \\frac{12}{13}$\n(5) $\\frac{13}{16} \\div \\frac{7}{16}$\n(6) $\\frac{19}{21} \\div \\frac{11}{21}$\n(7) $\\frac{22}{25} \\div \\frac{13}{25}$\n(8) $\\frac{17}{41} \\div \\frac{40}{41}$"
+    },
+    {
+      "page_id": "PAGE_009",
+      "page_number": 9,
+      "stage": "A",
+      "block_id": "BLOCK_008",
+      "problem_number": "003",
+      "difficulty": "A",
+      "badges": [],
+      "original_text": "003 계산해 보시오.\n(1) $\\frac{1}{2} \\div \\frac{1}{4}$   (2) $\\frac{2}{5} \\div \\frac{1}{15}$\n(3) $\\frac{4}{7} \\div \\frac{2}{21}$   (4) $\\frac{8}{9} \\div \\frac{4}{27}$\n(5) $\\frac{12}{13} \\div \\frac{4}{39}$   (6) $\\frac{14}{15} \\div \\frac{7}{30}$\n(7) $\\frac{15}{16} \\div \\frac{5}{32}$   (8) $\\frac{9}{20} \\div \\frac{3}{40}$"
+    },
+    {
+      "page_id": "PAGE_009",
+      "page_number": 9,
+      "stage": "A",
+      "block_id": "BLOCK_009",
+      "problem_number": "004",
+      "difficulty": "A",
+      "badges": [],
+      "original_text": "004 계산해 보시오.\n(1) $\\frac{2}{3} \\div \\frac{3}{4}$   (2) $\\frac{3}{5} \\div \\frac{2}{7}$\n(3) $\\frac{5}{6} \\div \\frac{3}{8}$   (4) $\\frac{7}{8} \\div \\frac{2}{5}$\n(5) $\\frac{11}{12} \\div \\frac{7}{8}$   (6) $\\frac{15}{16} \\div \\frac{2}{3}$\n(7) $\\frac{4}{25} \\div \\frac{3}{5}$   (8) $\\frac{27}{32} \\div \\frac{5}{8}$"
+    },
+    {
+      "page_id": "PAGE_010",
+      "page_number": 10,
+      "stage": "A",
+      "block_id": "BLOCK_008",
+      "problem_number": "005",
+      "difficulty": "A",
+      "badges": [],
+      "original_text": "005 $\\square$ 안에 알맞은 수를 써넣으시오.\n(1) $4 \\div \\frac{2}{3} = (4 \\div \\square) \\times \\square = \\square$\n(2) $8 \\div \\frac{4}{7} = (8 \\div \\square) \\times \\square = \\square$\n(3) $10 \\div \\frac{5}{6} = (10 \\div \\square) \\times \\square = \\square$\n(4) $14 \\div \\frac{2}{9} = (14 \\div \\square) \\times \\square = \\square$"
+    },
+    {
+      "page_id": "PAGE_010",
+      "page_number": 10,
+      "stage": "A",
+      "block_id": "BLOCK_009",
+      "problem_number": "006",
+      "difficulty": "A",
+      "badges": [],
+      "original_text": "006 계산해 보시오.\n(1) $6 \\div \\frac{2}{7}$   (2) $9 \\div \\frac{3}{5}$\n(3) $12 \\div \\frac{4}{5}$   (4) $15 \\div \\frac{5}{6}$\n(5) $18 \\div \\frac{9}{10}$   (6) $20 \\div \\frac{2}{3}$\n(7) $24 \\div \\frac{3}{4}$   (8) $35 \\div \\frac{7}{8}$"
+    },
+    {
+      "page_id": "PAGE_011",
+      "page_number": 11,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "007",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 007 [대표 문제]\n빈 곳에 알맞은 수를 써넣으시오.\n$\\frac{10}{17} \\quad \\div \\frac{5}{17} \\quad \\square$"
+    },
+    {
+      "page_id": "PAGE_011",
+      "page_number": 11,
+      "stage": "B",
+      "block_id": "BLOCK_005",
+      "problem_number": "008",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 008\n나눗셈의 몫의 크기를 비교하여 $\\bigcirc$ 안에 $>$, $=$, $<$를 알맞게 써넣으시오.\n$\\frac{8}{15} \\div \\frac{2}{15} \\bigcirc \\frac{14}{19} \\div \\frac{7}{19}$"
+    },
+    {
+      "page_id": "PAGE_011",
+      "page_number": 11,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "009",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 009\n수직선의 $0$과 $1$ 사이를 똑같이 $7$칸으로 나누었을 때 ㉯$\\div$㉮의 값을 구하시오.\n[          ]"
+    },
+    {
+      "page_id": "PAGE_011",
+      "page_number": 11,
+      "stage": "B",
+      "block_id": "BLOCK_007",
+      "problem_number": "010",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 010\n$\\square$ 안에 알맞은 수가 더 작은 것의 기호를 쓰시오.\n㉠ $\\frac{\\square}{11} \\div \\frac{2}{11} = 5$   ㉡ $\\frac{12}{25} \\div \\frac{\\square}{25} = 2$\n[          ]"
+    },
+    {
+      "page_id": "PAGE_011",
+      "page_number": 11,
+      "stage": "B",
+      "block_id": "BLOCK_009",
+      "problem_number": "011",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 011 [대표 문제]\n관계있는 것끼리 이어 보시오.\n$\\frac{6}{7} \\div \\frac{5}{7}$, $\\frac{9}{11} \\div \\frac{2}{11}$, $\\frac{5}{13} \\div \\frac{11}{13}$ | $6 \\div 5$, $5 \\div 11$, $9 \\div 2$ | $\\frac{5}{11}$, $1\\frac{1}{5}$, $4\\frac{1}{2}$"
+    },
+    {
+      "page_id": "PAGE_011",
+      "page_number": 11,
+      "stage": "B",
+      "block_id": "BLOCK_010",
+      "problem_number": "012",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 012\n큰 수를 작은 수로 나눈 몫을 구하시오.\n$\\frac{13}{17}$, $\\frac{8}{17}$\n[          ]"
+    },
+    {
+      "page_id": "PAGE_012",
+      "page_number": 12,
+      "stage": "B",
+      "block_id": "BLOCK_002",
+      "problem_number": "013",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 013\n㉠과 ㉡의 차를 구하시오.\n㉠ $\\frac{7}{10} \\div \\frac{1}{10}$   ㉡ $\\frac{13}{25} \\div \\frac{6}{25}$\n[          ]"
+    },
+    {
+      "page_id": "PAGE_012",
+      "page_number": 12,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "014",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 014\n$\\square$ 안에 알맞은 수를 써넣으시오.\n$\\frac{\\square}{35} \\div \\frac{13}{35} = \\frac{11}{13}$"
+    },
+    {
+      "page_id": "PAGE_012",
+      "page_number": 12,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "015",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 015\n다음 조건을 만족하는 진분수의 나눗셈을 쓰시오.\n[조건]\n• 두 분수의 분모는 같습니다.\n• $5 \\div 8$을 이용하여 계산할 수 있습니다.\n• 분모가 $10$보다 작습니다.\n[          ]"
+    },
+    {
+      "page_id": "PAGE_012",
+      "page_number": 12,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "016",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 016\n$\\frac{7}{8} \\div \\frac{7}{24}$을 계산하는 과정입니다. ㉠과 ㉡에 알맞은 수를 각각 구하시오.\n$\\frac{7}{8} \\div \\frac{7}{24} = \\frac{\\text{㉠}}{24} \\div \\frac{7}{24} = \\text{㉠} \\div 7 = \\text{㉡}$\n㉠ [          ]\n㉡ [          ]"
+    },
+    {
+      "page_id": "PAGE_012",
+      "page_number": 12,
+      "stage": "B",
+      "block_id": "BLOCK_007",
+      "problem_number": "017",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 017 [대표 문제]\n빈칸에 알맞은 수를 써넣으시오.\n(→ ÷) $\\frac{8}{9}$, $\\frac{2}{27}$, $\\square$ / $\\frac{4}{15}$, $\\frac{3}{10}$, $\\square$"
+    },
+    {
+      "page_id": "PAGE_012",
+      "page_number": 12,
+      "stage": "B",
+      "block_id": "BLOCK_008",
+      "problem_number": "018",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 018\n나눗셈의 몫이 자연수인 것에 색칠하시오.\n$\\frac{3}{4} \\div \\frac{1}{8}$   $\\frac{5}{8} \\div \\frac{3}{5}$"
+    },
+    {
+      "page_id": "PAGE_013",
+      "page_number": 13,
+      "stage": "B",
+      "block_id": "BLOCK_002",
+      "problem_number": "019",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 019\n몫이 더 작은 나눗셈을 만든 사람은 누구입니까?\n미나: $\\frac{1}{3} \\div \\frac{5}{6}$   예한: $\\frac{7}{18} \\div \\frac{4}{9}$\n[          ]"
+    },
+    {
+      "page_id": "PAGE_013",
+      "page_number": 13,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "020",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 020\n지민이가 $\\frac{2}{7} \\div \\frac{4}{5}$를 계산한 것입니다. 잘못 계산한 곳을 찾아 바르게 계산해 보시오.\n지민: \"$\\frac{2}{7} \\div \\frac{4}{5} = \\frac{4}{14} \\div \\frac{4}{5} = 14 \\div 5$니까 몫은 $\\frac{14}{5} = 2\\frac{4}{5}$야.\"\n$\\frac{2}{7} \\div \\frac{4}{5} =$"
+    },
+    {
+      "page_id": "PAGE_013",
+      "page_number": 13,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "021",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 021\n나눗셈의 몫이 다른 하나를 찾아 기호를 쓰시오.\n㉠ $\\frac{1}{2} \\div \\frac{1}{3}$   ㉡ $\\frac{5}{6} \\div \\frac{2}{3}$   ㉢ $\\frac{15}{26} \\div \\frac{5}{13}$\n[          ]"
+    },
+    {
+      "page_id": "PAGE_013",
+      "page_number": 13,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "022",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 022 [대표 문제]\n서빈이네 집에서는 밥을 한 번 지을 때마다 현미 $\\frac{1}{8}\\text{ kg}$을 사용합니다. 현미 $\\frac{5}{8}\\text{ kg}$으로 밥을 몇 번 지을 수 있습니까?\n[          ]"
+    },
+    {
+      "page_id": "PAGE_013",
+      "page_number": 13,
+      "stage": "B",
+      "block_id": "BLOCK_007",
+      "problem_number": "023",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 023\n굵기가 일정한 나무 도막 $\\frac{4}{5}\\text{ m}$의 무게가 $\\frac{7}{15}\\text{ kg}$일 때 나무 도막 $1\\text{ m}$의 무게는 몇 $\\text{kg}$인지 구하시오.\n[          ]"
+    },
+    {
+      "page_id": "PAGE_013",
+      "page_number": 13,
+      "stage": "B",
+      "block_id": "BLOCK_008",
+      "problem_number": "024",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 024\n재활용 쓰레기를 한결이는 $\\frac{45}{64}\\text{ kg}$, 재인이는 $\\frac{7}{64}\\text{ kg}$ 모았습니다. 한결이가 모은 재활용 쓰레기의 무게는 재인이가 모은 재활용 쓰레기의 무게의 몇 배입니까?\n[          ]"
+    },
+    {
+      "page_id": "PAGE_014",
+      "page_number": 14,
+      "stage": "B",
+      "block_id": "BLOCK_002",
+      "problem_number": "025",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 025\n우유가 병 전체의 $\\frac{14}{15}$만큼 들어 있습니다. 소미가 하루에 병 전체의 $\\frac{2}{15}$만큼씩 마시면 며칠 동안 마실 수 있습니까?\n[          ]"
+    },
+    {
+      "page_id": "PAGE_014",
+      "page_number": 14,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "026",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 026\n온율이네 집에서 도서관까지의 거리는 온율이네 집에서 학교까지의 거리의 몇 배입니까?\n(도서관 — $\\frac{7}{8}\\text{ km}$ — 집 — $\\frac{17}{20}\\text{ km}$ — 학교)\n[          ]"
+    },
+    {
+      "page_id": "PAGE_014",
+      "page_number": 14,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "027",
+      "difficulty": "B+",
+      "badges": [
+        "서술형"
+      ],
+      "original_text": "B+ 027 [서술형]\n초코 우유 한 잔을 만드는 데 코코아 가루 $\\frac{13}{60}$컵이 필요합니다. 코코아 가루 $1\\frac{11}{15}$컵 중 $\\frac{13}{15}$컵을 덜어 내고 남은 코코아 가루로 만들 수 있는 초코 우유는 몇 잔인지 풀이 과정을 쓰고, 답을 구하시오."
+    },
+    {
+      "page_id": "PAGE_014",
+      "page_number": 14,
+      "stage": "B",
+      "block_id": "BLOCK_007",
+      "problem_number": "028",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 028 [대표 문제]\n들이가 $\\frac{17}{22}\\text{ L}$인 물통에 물이 가득 들어 있습니다. 이 물통의 물을 덜어서 다른 그릇에 모두 옮기려면 들이가 $\\frac{5}{22}\\text{ L}$인 컵으로 적어도 몇 번 덜어 내야 하는지 구하시오.\n[          ]"
+    },
+    {
+      "page_id": "PAGE_014",
+      "page_number": 14,
+      "stage": "B",
+      "block_id": "BLOCK_008",
+      "problem_number": "029",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 029\n포장지가 $\\frac{5}{6}\\text{ m}^2$ 있습니다. 상자 한 개를 포장하는 데 포장지를 $\\frac{4}{15}\\text{ m}^2$씩 사용한다면 상자를 몇 개까지 포장할 수 있습니까?\n[          ]"
+    },
+    {
+      "page_id": "PAGE_014",
+      "page_number": 14,
+      "stage": "B",
+      "block_id": "BLOCK_009",
+      "problem_number": "030",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 030\n한 자루에 소금이 $\\frac{8}{25}\\text{ kg}$씩 들어 있습니다. 이 소금 $3$자루를 한 봉지에 $\\frac{9}{50}\\text{ kg}$씩 나누어 담아서 판다면 몇 봉지까지 팔 수 있는지 구하시오.\n[          ]"
+    },
+    {
+      "page_id": "PAGE_015",
+      "page_number": 15,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "031",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 031 [대표 문제]\n유나는 $\\frac{6}{7}\\text{ km}$를 걷는 데 $\\frac{2}{9}$시간이 걸린다고 합니다. 유나가 같은 빠르기로 쉬지 않고 걷는다면 $1$시간 동안 걸을 수 있는 거리는 몇 $\\text{km}$입니까?\n[          ]"
+    },
+    {
+      "page_id": "PAGE_015",
+      "page_number": 15,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "032",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 032\n보라는 $\\frac{32}{35}\\text{ km}$를 걷는 데 $16$분이 걸린다고 합니다. 보라가 같은 빠르기로 쉬지 않고 걷는다면 $1\\text{ km}$를 이동하는 데 걸리는 시간은 몇 시간인지 구하시오.\n(1) $16$분은 몇 시간인지 기약분수로 나타내시오.\n[          ]\n(2) 보라가 $1\\text{ km}$를 이동하는 데 걸리는 시간은 몇 시간입니까?\n[          ]"
+    },
+    {
+      "page_id": "PAGE_015",
+      "page_number": 15,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "033",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 033 [대표 문제]\n$\\square$ 안에 알맞은 수를 써넣으시오.\n$15 \\rightarrow \\div \\frac{1}{9} \\rightarrow \\square$"
+    },
+    {
+      "page_id": "PAGE_015",
+      "page_number": 15,
+      "stage": "B",
+      "block_id": "BLOCK_007",
+      "problem_number": "034",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 034\n$12 \\div \\frac{1}{2}$과 몫이 같은 나눗셈을 찾아 기호를 쓰시오.\n㉠ $4 \\div \\frac{1}{7}$   ㉡ $3 \\div \\frac{1}{8}$   ㉢ $20 \\div \\frac{1}{4}$\n[          ]"
+    },
+    {
+      "page_id": "PAGE_015",
+      "page_number": 15,
+      "stage": "B",
+      "block_id": "BLOCK_008",
+      "problem_number": "035",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 035\n나눗셈의 몫이 $20$보다 큰 것에 $\\bigcirc$표 하시오.\n$3 \\div \\frac{1}{6}$ [     ]   $2 \\div \\frac{1}{11}$ [     ]"
+    },
+    {
+      "page_id": "PAGE_016",
+      "page_number": 16,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "036",
+      "difficulty": "B-",
+      "badges": [],
+      "original_text": "B- 036\n$12 \\div \\frac{4}{9}$를 계산하는 과정입니다. ㉠과 ㉡에 알맞은 수를 각각 구하시오.\n$12 \\div \\frac{4}{9} = (12 \\div 4) \\times \\text{㉠} = \\text{㉡}$\n㉠ [          ]\n㉡ [          ]"
+    },
+    {
+      "page_id": "PAGE_016",
+      "page_number": 16,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "037",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 037 [대표 문제]\n빈칸에 알맞은 수를 써넣으시오.\n(가로: $10 \\div \\frac{5}{7} = \\square$, 세로: $10 \\div \\frac{2}{9} = \\square$)"
+    },
+    {
+      "page_id": "PAGE_016",
+      "page_number": 16,
+      "stage": "B",
+      "block_id": "BLOCK_005",
+      "problem_number": "038",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 038\n바르게 계산한 것의 기호를 쓰시오.\n㉠ $16 \\div \\frac{4}{5} = 20$   ㉡ $24 \\div \\frac{3}{8} = 9$\n[          ]"
+    },
+    {
+      "page_id": "PAGE_016",
+      "page_number": 16,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "039",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 039\n몫이 가장 작은 나눗셈을 찾아 $\\bigcirc$표 하시오.\n$5 \\div \\frac{5}{8}$ | $9 \\div \\frac{3}{10}$ | $12 \\div \\frac{4}{7}$"
+    },
+    {
+      "page_id": "PAGE_016",
+      "page_number": 16,
+      "stage": "B",
+      "block_id": "BLOCK_007",
+      "problem_number": "040",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 040\n㉮와 ㉯의 합을 구하시오.\n㉮ $12 \\div \\frac{6}{13}$\n㉯ $21 \\div \\frac{3}{8}$\n[          ]"
+    },
+    {
+      "page_id": "PAGE_016",
+      "page_number": 16,
+      "stage": "B",
+      "block_id": "BLOCK_008",
+      "problem_number": "041",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 041\n수 카드 $\\frac{4}{15}$, $\\frac{4}{9}$, $\\frac{4}{5}$ 중 가장 작은 수를 골라 $\\square$ 안에 써넣고, 몫을 구하시오.\n$20 \\div \\square$\n[          ]"
+    },
+    {
+      "page_id": "PAGE_017",
+      "page_number": 17,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "042",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 042 [대표 문제]\n떡 한 개를 만드는 데 쌀가루 $\\frac{1}{17}$컵이 필요합니다. 쌀가루 $6$컵으로 똑같은 떡을 몇 개까지 만들 수 있습니까?\n[          ]"
+    },
+    {
+      "page_id": "PAGE_017",
+      "page_number": 17,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "043",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 043\n방울토마토 $\\frac{3}{7}\\text{ kg}$의 가격이 $6000$원입니다. 방울토마토 $1\\text{ kg}$의 가격은 얼마인지 구하시오.\n[          ]"
+    },
+    {
+      "page_id": "PAGE_017",
+      "page_number": 17,
+      "stage": "B",
+      "block_id": "BLOCK_005",
+      "problem_number": "044",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 044\n어머니께서 한 봉지에 $2\\text{ kg}$인 고춧가루를 $4$봉지 사서 이웃 사람들에게 $\\frac{4}{5}\\text{ kg}$씩 나누어 주려고 합니다. 몇 명에게 나누어 줄 수 있습니까?\n[          ]"
+    },
+    {
+      "page_id": "PAGE_017",
+      "page_number": 17,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "045",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 045\n현주는 물 $9\\text{ L}$를 한 컵에 $\\frac{1}{3}\\text{ L}$씩 나누어 담고, 승우는 물 $21\\text{ L}$를 한 컵에 $\\frac{7}{8}\\text{ L}$씩 나누어 담았습니다. 현주와 승우가 나누어 담은 컵은 모두 몇 컵인지 구하시오.\n[          ]"
+    },
+    {
+      "page_id": "PAGE_017",
+      "page_number": 17,
+      "stage": "B",
+      "block_id": "BLOCK_007",
+      "problem_number": "046",
+      "difficulty": "B+",
+      "badges": [
+        "서술형"
+      ],
+      "original_text": "B+ 046 [서술형]\n그림과 같이 길이가 각각 $1\\frac{9}{20}\\text{ m}$, $2\\frac{1}{20}\\text{ m}$인 두 색 테이프를 $\\frac{1}{2}\\text{ m}$ 겹치게 이어 붙인 후 $\\frac{1}{5}\\text{ m}$씩 똑같이 나누었습니다. 나누어진 색 테이프는 몇 도막인지 풀이 과정을 쓰고, 답을 구하시오."
+    },
+    {
+      "page_id": "PAGE_018",
+      "page_number": 18,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "047",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 047 대표 문제\n1부터 9까지의 자연수 중에서 $\\square$ 안에 들어갈 수 있는 수를 모두 구하시오.\n$\\frac{6}{7} \\div \\frac{\\square}{21} > 6$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_018",
+      "page_number": 18,
+      "stage": "B",
+      "block_id": "BLOCK_005",
+      "problem_number": "048",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 048\n$\\square$ 안에 들어갈 수 있는 자연수 중에서 가장 작은 수를 구하시오.\n$16 \\div \\frac{4}{\\square} > 8 \\div \\frac{1}{5}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_018",
+      "page_number": 18,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "049",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 049\n$\\square$ 안에 들어갈 수 있는 자연수는 모두 몇 개인지 구하시오.\n$33 \\div \\frac{3}{4} < 20 \\div \\frac{4}{\\square} < 18 \\div \\frac{2}{9}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_018",
+      "page_number": 18,
+      "stage": "B",
+      "block_id": "BLOCK_008",
+      "problem_number": "050",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 050 대표 문제\n곱셈식의 일부분이 얼룩져 보이지 않습니다. 보이지 않는 부분의 수를 구하시오.\n$[\\text{얼룩}] \\times \\frac{3}{8} = \\frac{5}{12}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_018",
+      "page_number": 18,
+      "stage": "B",
+      "block_id": "BLOCK_009",
+      "problem_number": "051",
+      "difficulty": "B+",
+      "badges": [
+        "서술형"
+      ],
+      "original_text": "B+ 051 서술형\n같은 모양은 같은 수를 나타낼 때 $\\blacktriangle$에 알맞은 수는 얼마인지 풀이 과정을 쓰고, 답을 구하시오.\n• $\\blacksquare \\times \\frac{4}{7} = \\frac{2}{5}$\n• $\\blacksquare \\times \\blacktriangle = 7$"
+    },
+    {
+      "page_id": "PAGE_019",
+      "page_number": 19,
+      "stage": "A",
+      "block_id": "BLOCK_008",
+      "problem_number": "052",
+      "difficulty": "A",
+      "badges": [],
+      "original_text": "052 $\\square$ 안에 알맞은 수를 써넣으시오.\n(1) $\\frac{1}{2} \\div \\frac{3}{5} = \\frac{1}{2} \\times \\frac{\\square}{\\square} = \\frac{\\square}{\\square}$\n(2) $\\frac{4}{7} \\div \\frac{7}{8} = \\frac{4}{7} \\times \\frac{\\square}{\\square} = \\frac{\\square}{\\square}$\n(3) $\\frac{1}{8} \\div \\frac{4}{9} = \\frac{1}{8} \\times \\frac{\\square}{\\square} = \\frac{\\square}{\\square}$\n(4) $\\frac{8}{11} \\div \\frac{5}{6} = \\frac{8}{11} \\times \\frac{\\square}{\\square} = \\frac{\\square}{\\square}$"
+    },
+    {
+      "page_id": "PAGE_019",
+      "page_number": 19,
+      "stage": "A",
+      "block_id": "BLOCK_009",
+      "problem_number": "053",
+      "difficulty": "A",
+      "badges": [],
+      "original_text": "053 계산해 보시오.\n(1) $\\frac{1}{3} \\div \\frac{5}{6}$\n(2) $\\frac{2}{3} \\div \\frac{3}{4}$\n(3) $\\frac{5}{6} \\div \\frac{2}{9}$\n(4) $\\frac{7}{10} \\div \\frac{3}{4}$\n(5) $\\frac{1}{12} \\div \\frac{3}{13}$\n(6) $\\frac{15}{16} \\div \\frac{2}{3}$\n(7) $\\frac{8}{27} \\div \\frac{2}{15}$\n(8) $\\frac{3}{35} \\div \\frac{4}{21}$"
+    },
+    {
+      "page_id": "PAGE_020",
+      "page_number": 20,
+      "stage": "A",
+      "block_id": "BLOCK_007",
+      "problem_number": "054",
+      "difficulty": "A",
+      "badges": [],
+      "original_text": "054 $\\square$ 안에 알맞은 수를 써넣으시오.\n(1) $6 \\div 1\\frac{2}{5} = 6 \\div \\frac{\\square}{5} = 6 \\times \\frac{5}{\\square} = \\frac{\\square}{\\square} = \\square\\frac{\\square}{\\square}$\n(2) $2\\frac{1}{2} \\div \\frac{2}{5} = \\frac{\\square}{2} \\div \\frac{2}{5} = \\frac{\\square}{2} \\times \\frac{5}{\\square} = \\frac{\\square}{\\square} = \\square\\frac{\\square}{\\square}$\n(3) $3\\frac{1}{4} \\div 2\\frac{1}{3} = \\frac{\\square}{4} \\div \\frac{\\square}{3} = \\frac{\\square}{4} \\times \\frac{3}{\\square} = \\frac{\\square}{\\square} = \\square\\frac{\\square}{\\square}$"
+    },
+    {
+      "page_id": "PAGE_020",
+      "page_number": 20,
+      "stage": "A",
+      "block_id": "BLOCK_008",
+      "problem_number": "055",
+      "difficulty": "A",
+      "badges": [],
+      "original_text": "055 계산해 보시오.\n(1) $2 \\div 2\\frac{1}{2}$\n(2) $3 \\div 1\\frac{1}{5}$\n(3) $14 \\div 1\\frac{2}{5}$\n(4) $15 \\div 3\\frac{1}{3}$\n(5) $1\\frac{7}{10} \\div \\frac{4}{15}$\n(6) $2\\frac{1}{3} \\div \\frac{8}{9}$\n(7) $5\\frac{1}{6} \\div \\frac{3}{4}$\n(8) $2\\frac{4}{7} \\div 1\\frac{11}{21}$\n(9) $3\\frac{1}{11} \\div 2\\frac{5}{6}$\n(10) $4\\frac{1}{6} \\div 3\\frac{1}{8}$"
+    },
+    {
+      "page_id": "PAGE_021",
+      "page_number": 21,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "056",
+      "difficulty": "B-",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B- 056 대표 문제\n㉠과 ㉡에 알맞은 수를 각각 구하시오.\n$\\frac{4}{7} \\div \\frac{3}{5} = \\frac{4}{7} \\times \\frac{\\text{㉡}}{\\text{㉠}}$\n㉠ [ ]\n㉡ [ ]"
+    },
+    {
+      "page_id": "PAGE_021",
+      "page_number": 21,
+      "stage": "B",
+      "block_id": "BLOCK_005",
+      "problem_number": "057",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 057\n(분수)÷(분수)를 분수의 곱셈으로 바르게 나타낸 것을 찾아 이어 보시오.\n$\\frac{5}{11} \\div \\frac{3}{7}$ •    • $\\frac{3}{11} \\times \\frac{7}{5}$\n$\\frac{3}{5} \\div \\frac{7}{11}$ •    • $\\frac{5}{11} \\times \\frac{7}{3}$\n$\\frac{3}{11} \\div \\frac{5}{7}$ •    • $\\frac{3}{5} \\times \\frac{11}{7}$"
+    },
+    {
+      "page_id": "PAGE_021",
+      "page_number": 21,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "058",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 058\n곱셈으로 잘못 나타낸 것의 기호를 쓰시오.\n㉠ $\\frac{3}{7} \\div \\frac{3}{8} = \\frac{3}{7} \\times \\frac{8}{3}$\n㉡ $\\frac{1}{8} \\div \\frac{1}{5} = 8 \\times \\frac{1}{5}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_021",
+      "page_number": 21,
+      "stage": "B",
+      "block_id": "BLOCK_008",
+      "problem_number": "059",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 059 대표 문제\n빈칸에 알맞은 수를 써넣으시오.\n$\\frac{9}{14} \\xrightarrow{\\div \\frac{3}{8}} \\square$"
+    },
+    {
+      "page_id": "PAGE_021",
+      "page_number": 21,
+      "stage": "B",
+      "block_id": "BLOCK_009",
+      "problem_number": "060",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 060\n나눗셈의 몫이 1보다 큰 것에 색칠하시오.\n$\\frac{2}{3} \\div \\frac{5}{7}$    $\\frac{1}{2} \\div \\frac{2}{9}$"
+    },
+    {
+      "page_id": "PAGE_021",
+      "page_number": 21,
+      "stage": "B",
+      "block_id": "BLOCK_010",
+      "problem_number": "061",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 061\n나눗셈의 몫이 9인 것을 찾아 기호를 쓰시오.\n㉠ $\\frac{2}{5} \\div \\frac{2}{45}$    ㉡ $\\frac{10}{11} \\div \\frac{5}{22}$    ㉢ $\\frac{5}{6} \\div \\frac{5}{18}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_022",
+      "page_number": 22,
+      "stage": "B",
+      "block_id": "BLOCK_002",
+      "problem_number": "062",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 062\n두 나눗셈의 몫의 차를 구하시오.\n$\\frac{8}{9} \\div \\frac{3}{7}$    $\\frac{2}{3} \\div \\frac{3}{4}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_022",
+      "page_number": 22,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "063",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 063\n$\\square$ 안에 들어갈 수 있는 자연수는 모두 몇 개인지 구하시오.\n$\\frac{3}{8} \\div \\frac{1}{14} < \\square < \\frac{4}{5} \\div \\frac{2}{25}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_022",
+      "page_number": 22,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "064",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 064\n원 전체의 크기가 1이라고 할 때 색칠한 부분이 나타내는 분수를 $\\frac{3}{8}$으로 나눈 몫을 구하시오.\n[ ]"
+    },
+    {
+      "page_id": "PAGE_022",
+      "page_number": 22,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "065",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 065 대표 문제\n농구공의 무게는 $\\frac{5}{8}\\text{ kg}$이고 축구공의 무게는 $\\frac{2}{5}\\text{ kg}$입니다. 농구공의 무게는 축구공의 무게의 몇 배입니까?\n[ ]"
+    },
+    {
+      "page_id": "PAGE_022",
+      "page_number": 22,
+      "stage": "B",
+      "block_id": "BLOCK_007",
+      "problem_number": "066",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 066\n넓이가 $\\frac{9}{10}\\text{ m}^2$인 벽을 칠하는 데 페인트가 $\\frac{1}{12}\\text{ L}$ 필요합니다. 벽 $1\\text{ m}^2$를 칠하는 데 필요한 페인트는 몇 $\\text{L}$입니까? (단, $1\\text{ m}^2$를 칠하는 데 사용한 페인트의 양은 모두 같습니다.)\n[ ]"
+    },
+    {
+      "page_id": "PAGE_022",
+      "page_number": 22,
+      "stage": "B",
+      "block_id": "BLOCK_008",
+      "problem_number": "067",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 067\n지호가 마신 주스의 양은 선유가 마신 주스의 양의 $\\frac{3}{5}$배입니다. 주스를 지호가 $\\frac{2}{9}\\text{ L}$ 마셨다면 선유는 몇 $\\text{L}$ 마셨는지 구하시오.\n[ ]"
+    },
+    {
+      "page_id": "PAGE_023",
+      "page_number": 23,
+      "stage": "B",
+      "block_id": "BLOCK_002",
+      "problem_number": "068",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 068\n어느 농기계는 $\\frac{2}{3}$시간 동안 전체 밭의 $\\frac{4}{15}$를 갈았습니다. 이 농기계가 같은 빠르기로 밭을 간다면 1시간 동안 전체 밭의 얼마만큼을 갈 수 있는지 구하시오.\n[ ]"
+    },
+    {
+      "page_id": "PAGE_023",
+      "page_number": 23,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "069",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 069\n빵 한 개를 만드는 데 밀가루가 $\\frac{5}{16}\\text{ kg}$ 필요합니다. 밀가루 $\\frac{7}{8}\\text{ kg}$으로 똑같은 빵을 몇 개까지 만들 수 있는지 구하시오.\n[ ]"
+    },
+    {
+      "page_id": "PAGE_023",
+      "page_number": 23,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "070",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 070\n연비는 휘발유 $1\\text{ L}$로 갈 수 있는 거리입니다. 가 자동차는 휘발유 $\\frac{2}{15}\\text{ L}$로 $\\frac{7}{8}\\text{ km}$를 갈 수 있고, 나 자동차는 휘발유 $\\frac{4}{45}\\text{ L}$로 $\\frac{7}{10}\\text{ km}$를 갈 수 있습니다. 가와 나 자동차 중 연비가 더 높은 자동차는 어느 자동차인지 구하시오.\n(1) 가 자동차의 연비는 얼마입니까?\n[ ]\n(2) 나 자동차의 연비는 얼마입니까?\n[ ]\n(3) 연비가 더 높은 자동차는 어느 자동차입니까?\n[ ]"
+    },
+    {
+      "page_id": "PAGE_023",
+      "page_number": 23,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "071",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 071 대표 문제\n$\\square$ 안에 알맞은 수를 써넣으시오.\n$20 \\downarrow \\left[\\div 3\\frac{5}{9}\\right] \\downarrow \\square$"
+    },
+    {
+      "page_id": "PAGE_023",
+      "page_number": 23,
+      "stage": "B",
+      "block_id": "BLOCK_007",
+      "problem_number": "072",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 072\n자연수를 대분수로 나눈 몫을 구하시오.\n$\\frac{2}{3}$    $2\\frac{4}{7}$    $16$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_023",
+      "page_number": 23,
+      "stage": "B",
+      "block_id": "BLOCK_008",
+      "problem_number": "073",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 073\n㉮는 ㉯의 몇 배인지 구하시오.\n㉮ $22 \\div 1\\frac{2}{9}$    ㉯ $3 \\div 1\\frac{7}{11}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_024",
+      "page_number": 24,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "074",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 074\n보기와 같은 방법으로 계산해 보시오.\n[보기] $2\\frac{1}{4} \\div \\frac{3}{8} = \\frac{9}{4} \\div \\frac{3}{8} = \\frac{18}{8} \\div \\frac{3}{8} = 18 \\div 3 = 6$\n$4\\frac{1}{3} \\div \\frac{13}{18} =$ ________"
+    },
+    {
+      "page_id": "PAGE_024",
+      "page_number": 24,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "075",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 075 대표 문제\n나눗셈의 몫을 찾아 이어 보시오.\n$5\\frac{1}{2} \\div \\frac{5}{9}$ •    • $3\\frac{3}{25}$\n$2\\frac{3}{5} \\div \\frac{5}{6}$ •    • $10\\frac{9}{10}$\n                   • $9\\frac{9}{10}$"
+    },
+    {
+      "page_id": "PAGE_024",
+      "page_number": 24,
+      "stage": "B",
+      "block_id": "BLOCK_005",
+      "problem_number": "076",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 076\n몫이 자연수인 나눗셈을 찾아 기호를 쓰시오.\n㉠ $4\\frac{1}{4} \\div \\frac{11}{16}$    ㉡ $3\\frac{3}{7} \\div \\frac{3}{14}$    ㉢ $2\\frac{2}{9} \\div \\frac{2}{3}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_024",
+      "page_number": 24,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "077",
+      "difficulty": "B0",
+      "badges": [
+        "서술형"
+      ],
+      "original_text": "B0 077 서술형\n가장 큰 수를 가장 작은 수로 나눈 몫은 얼마인지 풀이 과정을 쓰고, 답을 구하시오.\n$\\frac{5}{12}$    $5\\frac{5}{9}$    $5\\frac{3}{11}$    $\\frac{4}{15}$"
+    },
+    {
+      "page_id": "PAGE_024",
+      "page_number": 24,
+      "stage": "B",
+      "block_id": "BLOCK_009",
+      "problem_number": "078",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 078 대표 문제\n빈칸에 알맞은 수를 써넣으시오.\n$1\\frac{1}{15}, 2\\frac{2}{5} \\xrightarrow{\\div 1\\frac{1}{3}} \\square, \\square$"
+    },
+    {
+      "page_id": "PAGE_025",
+      "page_number": 25,
+      "stage": "B",
+      "block_id": "BLOCK_002",
+      "problem_number": "079",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 079\n몫을 잘못 구한 사람의 이름을 쓰시오.\n건우: $1\\frac{3}{11} \\div 1\\frac{5}{7} = 1\\frac{21}{55}$\n지안: $1\\frac{5}{12} \\div 1\\frac{3}{8} = 1\\frac{1}{33}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_025",
+      "page_number": 25,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "080",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 080\n몫이 더 큰 나눗셈에 ○표 하시오.\n$4\\frac{2}{3} \\div 1\\frac{3}{4}$ | [ ]\n$3\\frac{1}{6} \\div 1\\frac{1}{9}$ | [ ]"
+    },
+    {
+      "page_id": "PAGE_025",
+      "page_number": 25,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "081",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 081\n$\\square$ 안에 들어갈 수 있는 자연수 중에서 가장 큰 수를 구하시오.\n$10\\frac{1}{8} \\div 3\\frac{3}{4} > \\frac{\\square}{10}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_025",
+      "page_number": 25,
+      "stage": "B",
+      "block_id": "BLOCK_005",
+      "problem_number": "082",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 082\n㉠$\\div$㉡의 값을 구하시오.\n㉠ $7\\frac{1}{2} \\div 1\\frac{5}{6}$\n㉡ $1\\frac{1}{2}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_025",
+      "page_number": 25,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "083",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 083\n$\\bigstar$에 알맞은 수를 구하시오.\n$1\\frac{13}{14} \\div 1\\frac{2}{7} = \\bigstar \\times 5\\frac{1}{4}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_025",
+      "page_number": 25,
+      "stage": "B",
+      "block_id": "BLOCK_008",
+      "problem_number": "084",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 084 대표 문제\n허브 향초 한 개를 만드는 데 오일이 $1\\frac{1}{2}\\text{ g}$ 필요합니다. 오일 $21\\text{ g}$으로는 똑같은 허브 향초를 몇 개 만들 수 있습니까?\n[ ]"
+    },
+    {
+      "page_id": "PAGE_026",
+      "page_number": 26,
+      "stage": "B",
+      "block_id": "BLOCK_002",
+      "problem_number": "085",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 085\n단호박의 무게는 파인애플의 무게의 몇 배인지 구하시오.\n단호박 $\\frac{4}{5}\\text{ kg}$, 파인애플 $1\\frac{3}{10}\\text{ kg}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_026",
+      "page_number": 26,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "086",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 086\n온유는 자전거로 1분 동안 $\\frac{2}{11}\\text{ km}$를 달립니다. 온유가 자전거로 $4\\frac{3}{5}\\text{ km}$를 같은 빠르기로 쉬지 않고 달리는 데 걸리는 시간은 몇 분 몇 초입니까?\n[ ]"
+    },
+    {
+      "page_id": "PAGE_026",
+      "page_number": 26,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "087",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 087\n식혜 $4\\frac{7}{10}\\text{ L}$를 한 병에 $\\frac{7}{20}\\text{ L}$씩 담아 5000원에 팔려고 합니다. 병에 담은 식혜를 모두 판다면 받을 수 있는 금액은 얼마인지 구하시오.\n[ ]"
+    },
+    {
+      "page_id": "PAGE_026",
+      "page_number": 26,
+      "stage": "B",
+      "block_id": "BLOCK_005",
+      "problem_number": "088",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 088\n어느 수도에서 1분 동안 물이 $5\\frac{1}{2}\\text{ L}$ 나옵니다. 물이 일정한 빠르기로 나온다면 이 수도에서 물을 $10\\frac{1}{12}\\text{ L}$ 받는 데 몇 분 몇 초가 걸립니까?\n[ ]"
+    },
+    {
+      "page_id": "PAGE_026",
+      "page_number": 26,
+      "stage": "B",
+      "block_id": "BLOCK_007",
+      "problem_number": "089",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 089 대표 문제\n넓이가 $2\\text{ m}^2$인 평행사변형의 높이가 $\\frac{2}{3}\\text{ m}$일 때 밑변의 길이는 몇 $\\text{m}$입니까?\n[ ]"
+    },
+    {
+      "page_id": "PAGE_026",
+      "page_number": 26,
+      "stage": "B",
+      "block_id": "BLOCK_008",
+      "problem_number": "090",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 090\n넓이가 $3\\frac{1}{3}\\text{ cm}^2$인 직사각형이 있습니다. 이 직사각형의 세로가 $1\\frac{5}{6}\\text{ cm}$일 때 가로는 몇 $\\text{cm}$입니까?\n[ ]"
+    },
+    {
+      "page_id": "PAGE_027",
+      "page_number": 27,
+      "stage": "B",
+      "block_id": "BLOCK_002",
+      "problem_number": "091",
+      "difficulty": "B0",
+      "badges": [],
+      "original_text": "B0 091 다음과 같이 넓이가 $4\\text{ m}^2$인 삼각형이 있습니다. 이 삼각형의 밑변의 길이가 $2\\frac{8}{13}\\text{ m}$일 때 높이는 몇 $\\text{m}$입니까? [ ]"
+    },
+    {
+      "page_id": "PAGE_027",
+      "page_number": 27,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "092",
+      "difficulty": "B+",
+      "badges": [
+        "서술형"
+      ],
+      "original_text": "B+ 092 서술형 그림과 같은 마름모와 직사각형의 넓이가 같을 때 직사각형의 세로는 몇 $\\text{cm}$인지 풀이 과정을 쓰고, 답을 구하시오."
+    },
+    {
+      "page_id": "PAGE_027",
+      "page_number": 27,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "093",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 093 대표 문제 기호 ◎에 대하여 가◎나=(가-나)÷나라고 약속할 때 $3\\frac{1}{4} \\text{◎} \\frac{2}{5}$의 값을 구하시오. [ ]"
+    },
+    {
+      "page_id": "PAGE_027",
+      "page_number": 27,
+      "stage": "B",
+      "block_id": "BLOCK_007",
+      "problem_number": "094",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 094 기호 ☆에 대하여 가☆나=나÷가-나라고 약속할 때 값이 더 큰 것의 기호를 쓰시오.\n㉠ $\\frac{2}{3} \\text{☆} \\frac{1}{2}$   ㉡ $\\frac{5}{6} \\text{☆} \\frac{1}{3}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_028",
+      "page_number": 28,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "095",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 095 대표 문제 바닥에 닿으면 떨어뜨린 높이의 $\\frac{3}{5}$만큼 수직으로 튀어 오르는 공이 있습니다. 이 공이 첫 번째로 튀어 오른 높이가 $1\\frac{3}{20}\\text{ m}$일 때 처음 공을 떨어뜨린 높이는 몇 $\\text{m}$입니까? [ ]"
+    },
+    {
+      "page_id": "PAGE_028",
+      "page_number": 28,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "096",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 096 바닥에 닿으면 떨어뜨린 높이의 $\\frac{2}{3}$만큼 수직으로 튀어 오르는 공이 있습니다. 이 공을 떨어뜨렸을 때 두 번째로 튀어 오른 높이가 $21\\frac{1}{3}\\text{ cm}$였습니다. 처음 공을 떨어뜨린 높이는 몇 $\\text{cm}$인지 구하시오. [ ]"
+    },
+    {
+      "page_id": "PAGE_028",
+      "page_number": 28,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "097",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 097 대표 문제 오른쪽 정육각형에서 색칠한 부분의 넓이가 $\\frac{17}{18}\\text{ m}^2$일 때 정육각형 전체의 넓이는 몇 $\\text{m}^2$입니까? [ ]"
+    },
+    {
+      "page_id": "PAGE_028",
+      "page_number": 28,
+      "stage": "B",
+      "block_id": "BLOCK_007",
+      "problem_number": "098",
+      "difficulty": "B+",
+      "badges": [
+        "서술형"
+      ],
+      "original_text": "B+ 098 서술형 오른쪽과 같이 원 모양의 피자 한 판을 똑같이 8조각으로 나누어 그중 5조각을 먹었습니다. 남은 피자 조각의 넓이가 $117\\frac{3}{4}\\text{ cm}^2$일 때 피자 한 판의 넓이는 몇 $\\text{cm}^2$인지 풀이 과정을 쓰고, 답을 구하시오."
+    },
+    {
+      "page_id": "PAGE_029",
+      "page_number": 29,
+      "stage": "B",
+      "block_id": "BLOCK_003",
+      "problem_number": "099",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 099 대표 문제 수 카드 3장을 $\\square$ 안에 한 번씩만 써넣어 몫이 가장 작은 나눗셈을 만들었을 때의 몫을 구하시오.\n[7] [5] [8]   $\\square\\frac{\\square}{\\square} \\div \\frac{3}{4}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_029",
+      "page_number": 29,
+      "stage": "B",
+      "block_id": "BLOCK_004",
+      "problem_number": "100",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 100 수 카드 [1], [3], [7]을 $\\square$ 안에 한 번씩만 써넣어 몫이 가장 큰 나눗셈을 만들었을 때의 몫을 구하시오.\n$\\frac{\\square}{8} \\div \\frac{\\square}{\\square}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_029",
+      "page_number": 29,
+      "stage": "B",
+      "block_id": "BLOCK_006",
+      "problem_number": "101",
+      "difficulty": "B0",
+      "badges": [
+        "대표 문제"
+      ],
+      "original_text": "B0 101 대표 문제 어떤 수를 $\\frac{2}{3}$로 나누어야 할 것을 잘못하여 곱했더니 $2\\frac{1}{4}$이 되었습니다. 바르게 계산한 값을 구하시오. [ ]"
+    },
+    {
+      "page_id": "PAGE_029",
+      "page_number": 29,
+      "stage": "B",
+      "block_id": "BLOCK_007",
+      "problem_number": "102",
+      "difficulty": "B+",
+      "badges": [],
+      "original_text": "B+ 102 지원이가 계산을 잘못한 이유를 설명한 것입니다. 바르게 계산한 값을 구하시오.\n지원: $3\\frac{2}{5}$를 ■로 나누어야 할 것을 잘못하여 $\\frac{2}{5}$를 ■로 나누었더니 $\\frac{5}{6}$가 되었어.\n[ ]"
+    },
+    {
+      "page_id": "PAGE_030",
+      "page_number": 30,
+      "stage": "C",
+      "block_id": "BLOCK_002",
+      "problem_number": "103",
+      "difficulty": "C",
+      "badges": [],
+      "original_text": "103 ㉠과 ㉡에 알맞은 수의 합을 구하시오.\n• $\\frac{4}{25} \\div \\frac{\\text{㉠}}{10} = \\frac{8}{15}$\n• $\\frac{15}{22} \\div \\frac{9}{11} = \\frac{\\text{㉡}}{6}$\n[ ]"
+    },
+    {
+      "page_id": "PAGE_030",
+      "page_number": 30,
+      "stage": "C",
+      "block_id": "BLOCK_003",
+      "problem_number": "104",
+      "difficulty": "C",
+      "badges": [],
+      "original_text": "104 다음과 같은 규칙으로 나눗셈이 놓여 있습니다. 일곱 번째 나눗셈의 몫을 구하시오.\n[첫 번째] $8 \\div \\frac{1}{2}$\n[두 번째] $11 \\div \\frac{3}{4}$\n[세 번째] $14 \\div \\frac{5}{6}$\n⋮   ⋮\n[ ]"
+    },
+    {
+      "page_id": "PAGE_030",
+      "page_number": 30,
+      "stage": "C",
+      "block_id": "BLOCK_004",
+      "problem_number": "105",
+      "difficulty": "C",
+      "badges": [],
+      "original_text": "105 $\\frac{61}{10}$의 분모와 분자에서 각각 어떤 수를 똑같이 뺀 후 $\\frac{7}{8}$을 곱했더니 $9\\frac{4}{5}$가 되었습니다. 어떤 수를 구하시오. [ ]"
+    },
+    {
+      "page_id": "PAGE_030",
+      "page_number": 30,
+      "stage": "C",
+      "block_id": "BLOCK_005",
+      "problem_number": "106",
+      "difficulty": "C",
+      "badges": [
+        "서술형"
+      ],
+      "original_text": "106 서술형 들이가 $10\\frac{1}{4}\\text{ L}$인 통에 물이 $4\\frac{3}{4}\\text{ L}$ 들어 있습니다. 일정한 빠르기로 1분에 $\\frac{11}{12}\\text{ L}$의 물이 나오는 수도로 이 통에 물을 가득 채우려면 몇 분이 걸리는지 풀이 과정을 쓰고, 답을 구하시오."
+    },
+    {
+      "page_id": "PAGE_031",
+      "page_number": 31,
+      "stage": "C",
+      "block_id": "BLOCK_002",
+      "problem_number": "107",
+      "difficulty": "C",
+      "badges": [],
+      "original_text": "107 수직선의 $\\frac{11}{50}$과 $\\frac{1}{2}$ 사이를 똑같이 나누었을 때 ★$\\div \\frac{4}{5}$의 값을 구하시오. [ ]"
+    },
+    {
+      "page_id": "PAGE_031",
+      "page_number": 31,
+      "stage": "C",
+      "block_id": "BLOCK_003",
+      "problem_number": "108",
+      "difficulty": "C",
+      "badges": [
+        "통합교과"
+      ],
+      "original_text": "108 통합교과 지구에서 몸무게가 $36\\text{ kg}$인 사람이 달에서 몸무게를 재면 $6\\text{ kg}$이 되는데 이는 지구와 달의 표면 중력이 다르기 때문입니다. 다음은 여러 천체의 표면 중력이 지구의 표면 중력의 몇 배인지 어림하여 나타낸 표입니다. 어느 우주인이 달에서 몸무게를 재었더니 $10\\text{ kg}$이었다면 같은 날 같은 시각에 이 우주인이 금성에서 잰 몸무게는 약 몇 $\\text{kg}$인지 구하시오.\n달: $\\frac{1}{6}$배 | 금성: $\\frac{9}{10}$배 | 화성: $\\frac{19}{50}$배 | 목성: $2\\frac{1}{2}$배\n약 [ ]"
+    },
+    {
+      "page_id": "PAGE_031",
+      "page_number": 31,
+      "stage": "C",
+      "block_id": "BLOCK_004",
+      "problem_number": "109",
+      "difficulty": "C",
+      "badges": [],
+      "original_text": "109 길이가 $\\frac{7}{8}\\text{ m}$이고, 무게가 $\\frac{5}{8}\\text{ kg}$인 굵기가 일정한 나무 막대가 있습니다. 이 나무 막대를 $\\frac{4}{5}\\text{ m}$ 잘라 사용했다면 남은 나무 막대의 무게는 몇 $\\text{kg}$인지 구하시오. [ ]"
+    },
+    {
+      "page_id": "PAGE_031",
+      "page_number": 31,
+      "stage": "C",
+      "block_id": "BLOCK_005",
+      "problem_number": "110",
+      "difficulty": "C",
+      "badges": [],
+      "original_text": "110 어떤 일을 윤서가 8일 동안 혼자서 하면 전체의 $\\frac{4}{11}$를 할 수 있고, 다혜가 5일 동안 혼자서 하면 전체의 $\\frac{25}{66}$를 할 수 있습니다. 이 일을 윤서가 혼자서 7일 동안 한 후 다혜가 혼자서 나머지 일을 끝내려고 한다면 다혜는 며칠 동안 일해야 하는지 구하시오. (단, 두 사람이 각각 하루 동안 하는 일의 양은 일정합니다.)\n(1) 윤서와 다혜가 하루 동안 할 수 있는 일의 양은 각각 전체의 얼마입니까?\n윤서 [ ]  다혜 [ ]\n(2) 다혜가 해야 할 일의 양은 전체의 얼마입니까? [ ]\n(3) 다혜는 며칠 동안 일해야 합니까? [ ]"
+    },
+    {
+      "page_id": "PAGE_032",
+      "page_number": 32,
+      "stage": "C",
+      "block_id": "BLOCK_002",
+      "problem_number": "111",
+      "difficulty": "C",
+      "badges": [],
+      "original_text": "111 원희네 밭 전체의 $\\frac{2}{15}$에는 토마토를 심고, 남은 밭의 $\\frac{10}{13}$에는 오이를 심었습니다. 아무것도 심지 않은 밭의 넓이가 $120\\text{ m}^2$라면 원희네 밭의 전체 넓이는 몇 $\\text{m}^2$입니까? [ ]"
+    },
+    {
+      "page_id": "PAGE_032",
+      "page_number": 32,
+      "stage": "C",
+      "block_id": "BLOCK_003",
+      "problem_number": "112",
+      "difficulty": "C",
+      "badges": [],
+      "original_text": "112 길이가 $15\\text{ cm}$인 양초에 불을 붙이고 3분이 지난 후 양초의 길이를 재었더니 $13\\frac{1}{5}\\text{ cm}$였습니다. 양초가 타는 빠르기가 일정할 때 양초가 모두 타려면 몇 분이 더 걸리는지 구하시오.\n(1) 3분 동안 탄 양초의 길이는 몇 $\\text{cm}$입니까? [ ]\n(2) 1분 동안 탄 양초의 길이는 몇 $\\text{cm}$입니까? [ ]\n(3) 양초가 모두 타려면 몇 분이 더 걸립니까? [ ]"
+    },
+    {
+      "page_id": "PAGE_032",
+      "page_number": 32,
+      "stage": "C",
+      "block_id": "BLOCK_004",
+      "problem_number": "113",
+      "difficulty": "C",
+      "badges": [
+        "서술형"
+      ],
+      "original_text": "113 서술형 진우는 아버지와 함께 밭에서 콩을 땄습니다. 아버지께서 딴 콩은 진우가 딴 콩의 $\\frac{5}{7}$배보다 $\\frac{11}{40}\\text{ kg}$ 더 많았습니다. 아버지께서 딴 콩이 $1\\frac{7}{8}\\text{ kg}$이라면 진우가 딴 콩의 무게는 몇 $\\text{kg}$인지 풀이 과정을 쓰고, 답을 구하시오."
+    },
+    {
+      "page_id": "PAGE_032",
+      "page_number": 32,
+      "stage": "C",
+      "block_id": "BLOCK_005",
+      "problem_number": "114",
+      "difficulty": "C",
+      "badges": [],
+      "original_text": "114 어느 날 낮의 길이가 밤의 길이보다 $1\\frac{1}{3}$시간 더 깁니다. 이 날 낮의 길이는 밤의 길이의 몇 배인지 구하시오. [ ]"
+    },
+    {
+      "page_id": "PAGE_033",
+      "page_number": 33,
+      "stage": "C",
+      "block_id": "BLOCK_002",
+      "problem_number": "115",
+      "difficulty": "C",
+      "badges": [],
+      "original_text": "115 연아네 학교의 작년 학생 수는 277명이었고, 올해 학생 수는 305명입니다. 올해 여학생 수는 작년과 같고, 남학생 수는 작년 남학생 수보다 $\\frac{4}{21}$만큼 더 늘어났습니다. 올해 연아네 학교의 여학생은 몇 명인지 구하시오. [ ]"
+    },
+    {
+      "page_id": "PAGE_033",
+      "page_number": 33,
+      "stage": "C",
+      "block_id": "BLOCK_003",
+      "problem_number": "116",
+      "difficulty": "C",
+      "badges": [],
+      "original_text": "116 자전거로 지후는 $7\\frac{1}{5}\\text{ km}$를 가는 데 $\\frac{6}{7}$시간이 걸렸고, 서영이는 $5\\frac{1}{4}\\text{ km}$를 가는 데 $\\frac{3}{5}$시간이 걸렸습니다. 지후와 서영이가 각각 같은 빠르기로 같은 곳에서 동시에 출발하여 같은 방향으로 쉬지 않고 자전거를 타고 간다면 한 시간 후 지후와 서영이 사이의 거리는 몇 $\\text{km}$인지 구하시오. [ ]"
+    },
+    {
+      "page_id": "PAGE_033",
+      "page_number": 33,
+      "stage": "C",
+      "block_id": "BLOCK_004",
+      "problem_number": "117",
+      "difficulty": "C",
+      "badges": [
+        "경시수준"
+      ],
+      "original_text": "117 경시수준 길이가 $\\frac{2}{25}\\text{ km}$인 열차가 1분에 $4\\frac{4}{11}\\text{ km}$를 달립니다. 이 열차가 같은 빠르기로 길이가 $7\\frac{23}{25}\\text{ km}$인 터널을 완전히 통과하는 데 걸리는 시간은 몇 초인지 구하시오. [ ]"
+    },
+    {
+      "page_id": "PAGE_033",
+      "page_number": 33,
+      "stage": "C",
+      "block_id": "BLOCK_005",
+      "problem_number": "118",
+      "difficulty": "C",
+      "badges": [
+        "경시수준"
+      ],
+      "original_text": "118 경시수준 다음 조건을 모두 만족하는 가장 작은 분수를 구하시오.\n조건\n• $\\frac{3}{8}$으로 나누면 몫이 자연수입니다.\n• $\\frac{5}{12}$로 나누어도 몫이 자연수입니다.\n[ ]"
+    },
+    {
+      "page_id": "PAGE_034",
+      "page_number": 34,
+      "stage": "CLOSING",
+      "block_id": "BLOCK_003",
+      "problem_number": null,
+      "difficulty": null,
+      "badges": [
+        "수학 놀이터"
+      ],
+      "original_text": "지은이가 친구들과 낚시를 하고 있습니다. 몫이 적혀 있는 물고기를 잡았을 때 각각 잡은 물고기에 낚싯줄을 이어 그려 보세요."
+    }
+  ],
+  "page_ids": [
+    "PAGE_007",
+    "PAGE_008",
+    "PAGE_009",
+    "PAGE_010",
+    "PAGE_011",
+    "PAGE_012",
+    "PAGE_013",
+    "PAGE_014",
+    "PAGE_015",
+    "PAGE_016",
+    "PAGE_017",
+    "PAGE_018",
+    "PAGE_019",
+    "PAGE_020",
+    "PAGE_021",
+    "PAGE_022",
+    "PAGE_023",
+    "PAGE_024",
+    "PAGE_025",
+    "PAGE_026",
+    "PAGE_027",
+    "PAGE_028",
+    "PAGE_029",
+    "PAGE_030",
+    "PAGE_031",
+    "PAGE_032",
+    "PAGE_033",
+    "PAGE_034"
+  ]
+}

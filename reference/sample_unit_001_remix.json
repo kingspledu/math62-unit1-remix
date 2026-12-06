@@ -1,0 +1,302 @@
+{
+  "remix_id": "REMIX_MATH_6_2_UNIT001_SPACE_LAB",
+  "source_book_id": "BOOK_MATH_ELEM_6_2",
+  "target_unit_id": "UNIT_001",
+  "theme": "우주 탐사 & 스마트팜 과학실 (신규 콘텐츠 동일 판본 재현 테스트)",
+  "grade_level": "초등학교 6학년 2학기",
+  "description": "원본 PDF 없이 JSON 레퍼런스 명세만으로 A단계(p.008), B단계+서술형(p.014), B단계 집중공략(p.029), C단계 경시수준(p.033) 4개 대표 판본을 100% 동일한 슬롯·문항 수·난이도 구조로 신규 제작한 PHASE 7 테스트 데이터",
+  "pages": [
+    {
+      "source_page_id": "PAGE_008",
+      "page_number": 8,
+      "printed_page_number": "008",
+      "stage": "A",
+      "page_type": "stage_a_concept",
+      "layout_id": "LAYOUT_STAGE_A_SPLIT",
+      "unit_title": "1. 분수의 나눗셈",
+      "answer_ref": "↪ 정답 02쪽",
+      "slots": [
+        {
+          "block_id": "BLOCK_001",
+          "component_type": "stage_badge",
+          "style_id": "STYLE_STAGE_A_HEADER",
+          "position": { "x": 18, "y": 14, "width": 46, "height": 34, "unit": "mm" },
+          "new_text": "A단계 기본 다잡기 [1]",
+          "latex": []
+        },
+        {
+          "block_id": "BLOCK_002",
+          "component_type": "concept_header",
+          "style_id": "STYLE_CONCEPT_TITLE",
+          "position": { "x": 70, "y": 24, "width": 126, "height": 10, "unit": "mm" },
+          "new_text": "1-1 분모가 같은 (분수)÷(분수)  [유형 001, 002, 004, 005]",
+          "latex": []
+        },
+        {
+          "block_id": "BLOCK_003",
+          "component_type": "concept_box",
+          "style_id": "STYLE_CONCEPT_RULE",
+          "position": { "x": 70, "y": 38, "width": 126, "height": 50, "unit": "mm" },
+          "new_text": "(1) 분자끼리 나누어떨어지는 경우\n[핵심] 분자끼리 나누어 몫을 자연수로 나타냅니다. (핵심1)\n예) 우주 식량 $\\frac{8}{9}\\text{ kg}$을 $\\frac{2}{9}\\text{ kg}$씩 나누어 담기: $\\frac{8}{9}$은 $\\frac{1}{9}$이 8개이고 $\\frac{2}{9}$는 $\\frac{1}{9}$이 2개이므로 $\\frac{8}{9} \\div \\frac{2}{9} = 8 \\div 2 = 4$",
+          "latex": ["\\frac{8}{9}", "\\frac{2}{9}", "\\frac{8}{9} \\div \\frac{2}{9} = 8 \\div 2 = 4"]
+        },
+        {
+          "block_id": "BLOCK_004",
+          "component_type": "concept_box",
+          "style_id": "STYLE_CONCEPT_RULE",
+          "position": { "x": 70, "y": 94, "width": 126, "height": 54, "unit": "mm" },
+          "new_text": "(2) 분자끼리 나누어떨어지지 않는 경우\n[핵심] 분자끼리 나누어 몫을 분수로 나타냅니다. (핵심2)\n예) 태양전지판 연료 $\\frac{10}{13} \\div \\frac{3}{13}$의 계산\n$\\frac{10}{13}$은 $\\frac{1}{13}$이 10개, $\\frac{3}{13}$은 $\\frac{1}{13}$이 3개이므로 $\\frac{10}{13} \\div \\frac{3}{13} = 10 \\div 3 = \\frac{10}{3} = 3\\frac{1}{3}$",
+          "latex": ["\\frac{10}{13} \\div \\frac{3}{13}", "10 \\div 3 = \\frac{10}{3} = 3\\frac{1}{3}"]
+        },
+        {
+          "block_id": "BLOCK_005",
+          "component_type": "concept_note",
+          "style_id": "STYLE_CONCEPT_NOTE",
+          "position": { "x": 18, "y": 58, "width": 48, "height": 34, "unit": "mm" },
+          "new_text": "핵심1 분모가 같은 분수 나눗셈에서 분자끼리 나누어떨어지면 분자끼리만 나누어 자연수 몫을 구합니다.",
+          "latex": []
+        },
+        {
+          "block_id": "BLOCK_006",
+          "component_type": "concept_note",
+          "style_id": "STYLE_CONCEPT_NOTE",
+          "position": { "x": 18, "y": 106, "width": 48, "height": 34, "unit": "mm" },
+          "new_text": "핵심2 나누어떨어지지 않으면 $\\frac{\\text{앞 분자}}{\\text{뒤 분자}}$로 쓰고 가분수는 대분수로 고칩니다.",
+          "latex": ["\\frac{\\text{앞 분자}}{\\text{뒤 분자}}"]
+        },
+        {
+          "block_id": "BLOCK_007",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 18, "y": 176, "width": 86, "height": 94, "unit": "mm" },
+          "metadata": { "problem_number": "001", "difficulty": "A", "badges": [], "sub_items": [
+            "(1) $\\frac{4}{5} \\div \\frac{2}{5}$", "(2) $\\frac{6}{7} \\div \\frac{1}{7}$",
+            "(3) $\\frac{9}{11} \\div \\frac{3}{11}$", "(4) $\\frac{8}{13} \\div \\frac{2}{13}$",
+            "(5) $\\frac{12}{17} \\div \\frac{4}{17}$", "(6) $\\frac{15}{19} \\div \\frac{5}{19}$",
+            "(7) $\\frac{18}{23} \\div \\frac{6}{23}$", "(8) $\\frac{24}{29} \\div \\frac{8}{29}$"
+          ]},
+          "new_text": "계산해 보시오.",
+          "latex": ["\\frac{4}{5} \\div \\frac{2}{5}", "\\frac{24}{29} \\div \\frac{8}{29}"]
+        },
+        {
+          "block_id": "BLOCK_008",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 112, "y": 176, "width": 84, "height": 94, "unit": "mm" },
+          "metadata": { "problem_number": "002", "difficulty": "A", "badges": [], "sub_items": [
+            "(1) $\\frac{3}{7} \\div \\frac{4}{7}$", "(2) $\\frac{5}{9} \\div \\frac{2}{9}$",
+            "(3) $\\frac{8}{11} \\div \\frac{5}{11}$", "(4) $\\frac{7}{15} \\div \\frac{11}{15}$",
+            "(5) $\\frac{13}{17} \\div \\frac{6}{17}$", "(6) $\\frac{14}{19} \\div \\frac{9}{19}$",
+            "(7) $\\frac{17}{23} \\div \\frac{12}{23}$", "(8) $\\frac{19}{31} \\div \\frac{25}{31}$"
+          ]},
+          "new_text": "계산해 보시오.",
+          "latex": ["\\frac{3}{7} \\div \\frac{4}{7}", "\\frac{19}{31} \\div \\frac{25}{31}"]
+        }
+      ]
+    },
+    {
+      "source_page_id": "PAGE_014",
+      "page_number": 14,
+      "printed_page_number": "014",
+      "stage": "B",
+      "page_type": "stage_b_type",
+      "layout_id": "LAYOUT_STAGE_B_2COL",
+      "unit_title": "1. 분수의 나눗셈",
+      "answer_ref": null,
+      "slots": [
+        {
+          "block_id": "BLOCK_001",
+          "component_type": "stage_badge",
+          "style_id": "STYLE_STAGE_B_HEADER",
+          "position": { "x": 16, "y": 12, "width": 52, "height": 14, "unit": "mm" },
+          "new_text": "B단계 유형 뽀개기 [1]",
+          "latex": []
+        },
+        {
+          "block_id": "BLOCK_002",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 16, "y": 32, "width": 88, "height": 48, "unit": "mm" },
+          "metadata": { "problem_number": "025", "difficulty": "B0", "badges": [], "has_answer_blank": true, "answer_verified": "6일" },
+          "new_text": "스마트팜 물탱크에 영양액이 전체의 $\\frac{18}{19}$만큼 들어 있습니다. 하루에 전체의 $\\frac{3}{19}$만큼씩 자동 급수하면 며칠 동안 사용할 수 있습니까?",
+          "latex": ["\\frac{18}{19}", "\\frac{3}{19}"]
+        },
+        {
+          "block_id": "BLOCK_003",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 16, "y": 86, "width": 88, "height": 58, "unit": "mm" },
+          "metadata": { "problem_number": "026", "difficulty": "B0", "badges": [], "has_answer_blank": true, "answer_verified": "$1\\frac{1}{11}$배" },
+          "new_text": "우주 기지에서 태양광 발전소까지의 거리는 $\\frac{5}{6}\\text{ km}$이고, 기지에서 온실까지의 거리는 $\\frac{11}{15}\\text{ km}$입니다. 발전소까지의 거리는 온실까지의 거리의 몇 배입니까?",
+          "latex": ["\\frac{5}{6}", "\\frac{11}{15}"]
+        },
+        {
+          "block_id": "BLOCK_004",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 16, "y": 154, "width": 88, "height": 116, "unit": "mm" },
+          "metadata": {
+            "problem_number": "027",
+            "difficulty": "B+",
+            "badges": ["서술형"],
+            "narrative_steps": ["1단계  남은 배양토의 양 구하기", "2단계  채울 수 있는 화분의 수 구하기"],
+            "has_answer_blank": true,
+            "answer_verified": "4개"
+          },
+          "new_text": "허브 화분 하나를 채우는 데 배양토 $\\frac{7}{36}$포대가 필요합니다. 배양토 $1\\frac{5}{12}$포대 중 $\\frac{7}{12}$포대를 먼저 쓰고 남은 배양토로 채울 수 있는 화분은 몇 개인지 풀이 과정을 쓰고, 답을 구하시오.",
+          "latex": ["\\frac{7}{36}", "1\\frac{5}{12}", "\\frac{7}{12}"]
+        },
+        {
+          "block_id": "BLOCK_005",
+          "component_type": "type_header_box",
+          "style_id": "STYLE_TYPE_BOX_TITLE",
+          "position": { "x": 112, "y": 24, "width": 84, "height": 62, "unit": "mm" },
+          "metadata": { "type_number": "유형 005", "concept_refs": ["008쪽 1-1", "009쪽 1-2"] },
+          "new_text": "유형 005  최소(최대)의 활용\n• 실험실에 증류수가 $\\frac{7}{8}\\text{ L}$ 있습니다. 이 증류수를 $\\frac{3}{16}\\text{ L}$씩 담는 비커에 모두 옮겨 담으려면 비커는 적어도 몇 개 필요한지 구하기\n→ $\\frac{7}{8} \\div \\frac{3}{16} = \\frac{14}{16} \\div \\frac{3}{16} = \\frac{14}{3} = 4\\frac{2}{3}$\n비커는 적어도 $4+1=5$(개) 필요합니다.",
+          "latex": ["\\frac{7}{8}", "\\frac{3}{16}", "\\frac{14}{3} = 4\\frac{2}{3}"]
+        },
+        {
+          "block_id": "BLOCK_006",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 112, "y": 92, "width": 84, "height": 58, "unit": "mm" },
+          "metadata": { "problem_number": "028", "difficulty": "B0", "badges": ["대표 문제"], "has_answer_blank": true, "answer_verified": "4번" },
+          "new_text": "들이가 $\\frac{19}{24}\\text{ L}$인 산소 탱크에 액체가 가득 들어 있습니다. 이 액체를 $\\frac{5}{24}\\text{ L}$ 용기로 모두 옮기려면 적어도 몇 번 덜어 내야 하는지 구하시오.",
+          "latex": ["\\frac{19}{24}", "\\frac{5}{24}"]
+        },
+        {
+          "block_id": "BLOCK_007",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 112, "y": 156, "width": 84, "height": 54, "unit": "mm" },
+          "metadata": { "problem_number": "029", "difficulty": "B0", "badges": [], "has_answer_blank": true, "answer_verified": "3개" },
+          "new_text": "단열 필름이 $\\frac{7}{9}\\text{ m}^2$ 있습니다. 태양광 모듈 한 개를 덮는 데 필름을 $\\frac{2}{9}\\text{ m}^2$씩 사용한다면 모듈을 몇 개까지 덮을 수 있습니까?",
+          "latex": ["\\frac{7}{9}", "\\frac{2}{9}"]
+        },
+        {
+          "block_id": "BLOCK_008",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 112, "y": 216, "width": 84, "height": 54, "unit": "mm" },
+          "metadata": { "problem_number": "030", "difficulty": "B+", "badges": [], "has_answer_blank": true, "answer_verified": "6봉지" },
+          "new_text": "한 상자에 씨앗이 $\\frac{7}{20}\\text{ kg}$씩 들어 있습니다. 이 씨앗 3상자를 한 봉지에 $\\frac{4}{25}\\text{ kg}$씩 나누어 담으면 몇 봉지까지 만들 수 있는지 구하시오.",
+          "latex": ["\\frac{7}{20}", "\\frac{4}{25}"]
+        }
+      ]
+    },
+    {
+      "source_page_id": "PAGE_029",
+      "page_number": 29,
+      "printed_page_number": "029",
+      "stage": "B",
+      "page_type": "stage_b_focus",
+      "layout_id": "LAYOUT_STAGE_B_2COL",
+      "unit_title": "1. 분수의 나눗셈",
+      "answer_ref": "↪ 빠른 정답 03쪽, 자세한 풀이 20쪽",
+      "slots": [
+        {
+          "block_id": "BLOCK_001",
+          "component_type": "focus_strategy_box",
+          "style_id": "STYLE_FOCUS_BOX_TITLE",
+          "position": { "x": 16, "y": 24, "width": 88, "height": 96, "unit": "mm" },
+          "metadata": { "type_number": "유형 023", "badges": ["집중 공략"], "concept_refs": ["019쪽 1-4", "020쪽 1-5"] },
+          "new_text": "유형 023  수 카드로 나눗셈 만들기 [집중 공략]\n• 우주 칩 카드 [2], [5], [9] 중 2장을 골라 $\\frac{\\square}{\\square} \\div \\frac{4}{7}$에서 가장 작은 몫 구하기\n[1단계] 가장 작은 진분수 만들기 → $\\frac{2}{9}$\n[2단계] 몫 구하기 → $\\frac{2}{9} \\div \\frac{4}{7} = \\frac{2}{9} \\times \\frac{7}{4} = \\frac{7}{18}$",
+          "latex": ["\\frac{\\square}{\\square} \\div \\frac{4}{7}", "\\frac{2}{9} \\div \\frac{4}{7} = \\frac{7}{18}"]
+        },
+        {
+          "block_id": "BLOCK_002",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 16, "y": 128, "width": 88, "height": 68, "unit": "mm" },
+          "metadata": { "problem_number": "099", "difficulty": "B0", "badges": ["대표 문제"], "has_answer_blank": true, "answer_verified": "$5\\frac{3}{8}$" },
+          "new_text": "데이터 카드 [4], [6], [9] 3장을 $\\square\\frac{\\square}{\\square} \\div \\frac{4}{5}$의 $\\square$ 안에 한 번씩만 써넣어 몫이 가장 작은 나눗셈을 만들었을 때의 몫을 구하시오.",
+          "latex": ["\\square\\frac{\\square}{\\square} \\div \\frac{4}{5}"]
+        },
+        {
+          "block_id": "BLOCK_003",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 16, "y": 204, "width": 88, "height": 66, "unit": "mm" },
+          "metadata": { "problem_number": "100", "difficulty": "B+", "badges": [], "has_answer_blank": true, "answer_verified": "$2\\frac{5}{8}$" },
+          "new_text": "수 카드 [2], [3], [7]을 $\\frac{\\square}{8} \\div \\frac{\\square}{\\square}$의 $\\square$ 안에 한 번씩만 써넣어 몫이 가장 큰 나눗셈을 만들었을 때의 몫을 구하시오.",
+          "latex": ["\\frac{\\square}{8} \\div \\frac{\\square}{\\square}"]
+        },
+        {
+          "block_id": "BLOCK_004",
+          "component_type": "focus_strategy_box",
+          "style_id": "STYLE_FOCUS_BOX_TITLE",
+          "position": { "x": 112, "y": 24, "width": 84, "height": 106, "unit": "mm" },
+          "metadata": { "type_number": "유형 024", "badges": ["집중 공략"], "concept_refs": ["019쪽 1-4", "020쪽 1-5"] },
+          "new_text": "유형 024  바르게 계산한 값 구하기 [집중 공략]\n• 어떤 수를 $1\\frac{1}{3}$로 나누어야 할 것을 잘못하여 곱했더니 $3\\frac{5}{9}$가 되었을 때 바르게 계산한 값 구하기\n[1단계] 어떤 수: $3\\frac{5}{9} \\div 1\\frac{1}{3} = \\frac{32}{9} \\times \\frac{3}{4} = \\frac{8}{3} = 2\\frac{2}{3}$\n[2단계] 바르게 계산: $2\\frac{2}{3} \\div 1\\frac{1}{3} = \\frac{8}{3} \\times \\frac{3}{4} = 2$",
+          "latex": ["1\\frac{1}{3}", "3\\frac{5}{9}", "2\\frac{2}{3} \\div 1\\frac{1}{3} = 2"]
+        },
+        {
+          "block_id": "BLOCK_005",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 112, "y": 138, "width": 84, "height": 62, "unit": "mm" },
+          "metadata": { "problem_number": "101", "difficulty": "B0", "badges": ["대표 문제"], "has_answer_blank": true, "answer_verified": "$3\\frac{3}{5}$" },
+          "new_text": "로봇 팔의 이동 거리를 구하려다 어떤 수를 $\\frac{5}{6}$로 나누어야 할 것을 잘못하여 곱했더니 $2\\frac{1}{2}$이 되었습니다. 바르게 계산한 값을 구하시오.",
+          "latex": ["\\frac{5}{6}", "2\\frac{1}{2}"]
+        },
+        {
+          "block_id": "BLOCK_006",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 112, "y": 208, "width": 84, "height": 62, "unit": "mm" },
+          "metadata": { "problem_number": "102", "difficulty": "B+", "badges": [], "has_answer_blank": true, "answer_verified": "$4\\frac{1}{5}$" },
+          "new_text": "하늘이가 탐사선 연료 비율을 잘못 계산했습니다. $2\\frac{4}{5}$을 $\\blacksquare$로 나누어야 할 것을 잘못하여 $\\frac{4}{5}$을 $\\blacksquare$로 나누었더니 $1\\frac{1}{5}$이 되었습니다. 바르게 계산한 값을 구하시오.",
+          "latex": ["2\\frac{4}{5}", "\\frac{4}{5}", "1\\frac{1}{5}"]
+        }
+      ]
+    },
+    {
+      "source_page_id": "PAGE_033",
+      "page_number": 33,
+      "printed_page_number": "033",
+      "stage": "C",
+      "page_type": "stage_c_challenge",
+      "layout_id": "LAYOUT_STAGE_C_2COL",
+      "unit_title": "1. 분수의 나눗셈",
+      "answer_ref": "↪ 빠른 정답 03쪽, 자세한 풀이 23쪽",
+      "slots": [
+        {
+          "block_id": "BLOCK_001",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 16, "y": 24, "width": 88, "height": 118, "unit": "mm" },
+          "metadata": { "problem_number": "115", "difficulty": "C", "badges": [], "has_answer_blank": true, "answer_verified": "120개" },
+          "new_text": "스마트팜의 작년 전체 재배 베드 수는 240개였고, 올해는 264개입니다. 올해 딸기 베드 수는 작년과 같고, 토마토 베드 수는 작년보다 $\\frac{1}{5}$만큼 더 늘어났습니다. 올해 딸기 베드 수는 몇 개인지 구하시오.",
+          "latex": ["\\frac{1}{5}"]
+        },
+        {
+          "block_id": "BLOCK_002",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 16, "y": 150, "width": 88, "height": 118, "unit": "mm" },
+          "metadata": { "problem_number": "116", "difficulty": "C", "badges": [], "has_answer_blank": true, "answer_verified": "$1\\frac{2}{5}\\text{ km}$" },
+          "new_text": "탐사 로버 A는 $6\\frac{3}{5}\\text{ km}$를 가는 데 $\\frac{3}{4}$시간이 걸렸고, 로버 B는 $4\\frac{1}{2}\\text{ km}$를 가는 데 $\\frac{3}{5}$시간이 걸렸습니다. 두 로버가 같은 곳에서 동시에 같은 방향으로 출발하면 1시간 후 두 로버 사이의 거리는 몇 $\\text{km}$인지 구하시오.",
+          "latex": ["6\\frac{3}{5}", "\\frac{3}{4}", "4\\frac{1}{2}", "\\frac{3}{5}"]
+        },
+        {
+          "block_id": "BLOCK_003",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 112, "y": 24, "width": 84, "height": 118, "unit": "mm" },
+          "metadata": { "problem_number": "117", "difficulty": "C", "badges": ["경시수준"], "has_answer_blank": true, "answer_verified": "90초" },
+          "new_text": "길이가 $\\frac{3}{20}\\text{ km}$인 자기부상 화물열차가 1분에 $3\\frac{3}{5}\\text{ km}$를 달립니다. 이 열차가 같은 빠르기로 길이가 $5\\frac{1}{4}\\text{ km}$인 해저 터널을 완전히 통과하는 데 걸리는 시간은 몇 초인지 구하시오.",
+          "latex": ["\\frac{3}{20}", "3\\frac{3}{5}", "5\\frac{1}{4}"]
+        },
+        {
+          "block_id": "BLOCK_004",
+          "component_type": "problem_item",
+          "style_id": "STYLE_PROBLEM_BODY",
+          "position": { "x": 112, "y": 150, "width": 84, "height": 118, "unit": "mm" },
+          "metadata": { "problem_number": "118", "difficulty": "C", "badges": ["경시수준"], "has_answer_blank": true, "answer_verified": "$3\\frac{3}{4}$" },
+          "new_text": "다음 [조건]을 모두 만족하는 가장 작은 분수를 구하시오.\n[조건]\n• $\\frac{5}{12}$으로 나누면 몫이 자연수입니다.\n• $\\frac{3}{8}$으로 나누어도 몫이 자연수입니다.",
+          "latex": ["\\frac{5}{12}", "\\frac{3}{8}"]
+        }
+      ]
+    }
+  ]
+}
